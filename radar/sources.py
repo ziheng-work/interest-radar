@@ -25,9 +25,10 @@ def _norm(s):
 
 
 def _title_match(seed, title):
-    """改编判断：候选标题里要完整包含种子作品名，避免搜索结果里的无关作品。"""
+    """改编 / 系列判断：候选标题要以种子作品名开头。
+    只要求“包含”会误伤：「幽灵地铁」不是地铁系列，「彗星战团 - 悲情城市」也不是《悲情城市》改编。"""
     a, b = _norm(seed), _norm(title)
-    return len(a) >= 2 and a in b
+    return len(a) >= 2 and b.startswith(a)
 
 
 def _cand(**kw):
