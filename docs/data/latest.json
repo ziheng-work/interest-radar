@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "generated_at": "2026-12-07T14:24:21+00:00",
+ "generated_at": "2026-12-07T14:28:21+00:00",
  "stats": {
   "books": {
    "fetched": 0,
@@ -15,9 +15,9 @@
    "engine": "rule"
   },
   "games": {
-   "fetched": 33,
-   "candidates": 33,
-   "picked": 2,
+   "fetched": 32,
+   "candidates": 32,
+   "picked": 1,
    "engine": "rule"
   }
  },
@@ -49,37 +49,6 @@
    "title": "地铁2039",
    "score": 52,
    "reason": "你在玩的「地铁」系列出新作了。"
-  },
-  {
-   "original_title": "",
-   "date": "2026 年 2 月 19 日",
-   "creators": [
-    "Thunderboom Studios"
-   ],
-   "tags": [
-    "休闲",
-    "独立",
-    "竞速",
-    "模拟",
-    "抢先体验"
-   ],
-   "rating": null,
-   "rating_count": 272,
-   "price": {
-    "final": 58.0,
-    "original": 58.0,
-    "discount": 0
-   },
-   "url": "https://store.steampowered.com/app/2638250/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638250/77a809e3088f81992b8d85797548dd6ae026e37a/capsule_231x87.jpg?t=1791040891",
-   "signal": "系列新作",
-   "signal_note": "「Apex」系列",
-   "summary": "A physics-driven arcade racer where racing, drifting, and stunting come together. Compete on global leaderboards, build and share your own tracks, customize you",
-   "id": "games:steam:2638250",
-   "media": "games",
-   "title": "Apex Rush",
-   "score": 52,
-   "reason": "你在玩的「Apex」系列出新作了。"
   }
  ]
 }
