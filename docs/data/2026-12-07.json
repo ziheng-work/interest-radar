@@ -1,0 +1,162 @@
+{
+ "date": "2026-12-07",
+ "generated_at": "2026-12-07T12:17:30+00:00",
+ "stats": {
+  "books": {
+   "fetched": 0,
+   "candidates": 0,
+   "picked": 0,
+   "engine": "rule"
+  },
+  "movies": {
+   "fetched": 0,
+   "candidates": 0,
+   "picked": 0,
+   "engine": "rule"
+  },
+  "games": {
+   "fetched": 31,
+   "candidates": 31,
+   "picked": 5,
+   "engine": "rule"
+  }
+ },
+ "items": [
+  {
+   "original_title": "",
+   "date": "2027 年 2 月 4 日",
+   "creators": [
+    "4A Games"
+   ],
+   "tags": [
+    "动作",
+    "冒险"
+   ],
+   "rating": null,
+   "rating_count": null,
+   "price": {
+    "final": 298.0,
+    "original": 298.0,
+    "discount": 0
+   },
+   "url": "https://store.steampowered.com/app/2590240/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2590240/f7dec13c8ffcbd8eaf5c058d93cb006f64ecd179/capsule_231x87_schinese.jpg?t=1792741532",
+   "signal": "系列新作",
+   "signal_note": "「地铁」系列",
+   "summary": "《地铁2039》是 4A Games 推出的又一款里程碑式第一人称射击游戏，依旧延续了广受好评的重叙事风格。后末日之下，踏上一场直抵莫斯科黑暗腹地的苦痛之旅，在事关地铁存亡的争斗中寻找出路。",
+   "id": "games:steam:2590240",
+   "media": "games",
+   "title": "地铁2039",
+   "score": 52,
+   "reason": "你在玩的「地铁」系列出新作了。"
+  },
+  {
+   "original_title": "",
+   "date": "2026 年 8 月 19 日",
+   "creators": [
+    "Eazy Wizard"
+   ],
+   "tags": [
+    "动作",
+    "冒险"
+   ],
+   "rating": null,
+   "rating_count": null,
+   "price": {
+    "final": 22.0,
+    "original": 22.0,
+    "discount": 0
+   },
+   "url": "https://store.steampowered.com/app/3826420/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3826420/5daf81fbbbf51d87b2b4bf03441fd4a5ee66dcad/capsule_231x87.jpg?t=1787186930",
+   "signal": "系列新作",
+   "signal_note": "「地铁」系列",
+   "summary": "《Spirited Line》是一款一击必杀的BOSS连战砍杀动作游戏。于极简而超现实的地铁中，与独特灵魂展开激烈对决。专注与时机，将决定你能否生存。",
+   "id": "games:steam:3826420",
+   "media": "games",
+   "title": "幽灵地铁",
+   "score": 52,
+   "reason": "你在玩的「地铁」系列出新作了。"
+  },
+  {
+   "original_title": "",
+   "date": "2025 年 1 月 20 日",
+   "creators": [
+    "CLOCKUP"
+   ],
+   "tags": [
+    "冒险"
+   ],
+   "rating": null,
+   "rating_count": 137,
+   "price": {
+    "final": 76.0,
+    "original": 76.0,
+    "discount": 0
+   },
+   "url": "https://store.steampowered.com/app/3137110/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3137110/capsule_231x87_schinese.jpg?t=1782694743",
+   "signal": "改编",
+   "signal_note": "改编自你想读的书《牺牲》",
+   "summary": "恶的异能者・邪恶力量突然出现，导致犯罪在魔都蔓延。舞台是在其中央建造的乐园城市，正义之都。任务就是让逮捕到的S级邪恶力量早日改过自新，转化为英雄。矫正邪恶力量，将其力量献给正义吧！",
+   "id": "games:steam:3137110",
+   "media": "games",
+   "title": "SACRIFICE VILLAINS：牺牲恶棍",
+   "score": 50,
+   "reason": "改编自你想读的书《牺牲》，可以看看换了媒介之后讲法有什么不同。"
+  },
+  {
+   "original_title": "",
+   "date": "2024 年 2 月 6 日",
+   "creators": [
+    "星火工造"
+   ],
+   "tags": [
+    "冒险",
+    "独立",
+    "免费开玩"
+   ],
+   "rating": null,
+   "rating_count": null,
+   "price": null,
+   "url": "https://store.steampowered.com/app/2804640/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2804640/capsule_231x87_schinese.jpg?t=1707225912",
+   "signal": "改编",
+   "signal_note": "改编自你想看的影视《悲情城市》",
+   "summary": "爵士、梦想、电台、战争…… 这是一个与本篇互为表里的独立故事，不了解前作的玩家也可以无障碍地体验。 此内容需要在 Steam 上拥有基础游戏 彗星战团 才能畅玩。",
+   "id": "games:steam:2804640",
+   "media": "games",
+   "title": "彗星战团 - 悲情城市",
+   "score": 50,
+   "reason": "改编自你想看的影视《悲情城市》，可以看看换了媒介之后讲法有什么不同。"
+  },
+  {
+   "original_title": "",
+   "date": "2019 年 12 月 5 日",
+   "creators": [
+    "Rockstar Games"
+   ],
+   "tags": [
+    "动作",
+    "冒险"
+   ],
+   "rating": null,
+   "rating_count": 889286,
+   "price": {
+    "final": 69.75,
+    "original": 279.0,
+    "discount": 75
+   },
+   "url": "https://store.steampowered.com/app/1174180/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
+   "signal": "打折",
+   "signal_note": "-75%",
+   "summary": "亚瑟·摩根和范德林德帮众是一群逃亡在外的亡命之徒。联邦侦探和赏金猎人在他们的身后穷追不舍，亚瑟一行人必须在广袤蛮荒的腹地上四处劫掠、挣扎求生。",
+   "id": "games:steam:1174180",
+   "media": "games",
+   "title": "Red Dead Redemption 2",
+   "score": 40,
+   "reason": "打折，和你的口味有一点交集，先放这里备选。 现在打 2.5 折，¥70。"
+  }
+ ]
+}
