@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "generated_at": "2026-12-07T14:19:49+00:00",
+ "generated_at": "2026-12-07T14:24:21+00:00",
  "stats": {
   "books": {
    "fetched": 0,
@@ -15,8 +15,8 @@
    "engine": "rule"
   },
   "games": {
-   "fetched": 35,
-   "candidates": 35,
+   "fetched": 33,
+   "candidates": 33,
    "picked": 2,
    "engine": "rule"
   }
@@ -52,28 +52,34 @@
   },
   {
    "original_title": "",
-   "date": "2027 年",
+   "date": "2026 年 2 月 19 日",
    "creators": [
-    "ArcoDev"
+    "Thunderboom Studios"
    ],
    "tags": [
-    "动作",
+    "休闲",
+    "独立",
+    "竞速",
     "模拟",
-    "策略"
+    "抢先体验"
    ],
    "rating": null,
-   "rating_count": null,
-   "price": null,
-   "url": "https://store.steampowered.com/app/4637490/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4637490/b11dfd023410d9f619dec7044abc5045d37b124a/capsule_231x87_schinese.jpg?t=1792140257",
+   "rating_count": 272,
+   "price": {
+    "final": 58.0,
+    "original": 58.0,
+    "discount": 0
+   },
+   "url": "https://store.steampowered.com/app/2638250/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638250/77a809e3088f81992b8d85797548dd6ae026e37a/capsule_231x87.jpg?t=1791040891",
    "signal": "系列新作",
-   "signal_note": "「地铁」系列",
-   "summary": "掌控赛博朋克世界中一条正在崩塌的地铁线路。运送乘客，建造并升级列车，强化系统并完成各种任务。抵御威胁，实现运输自动化，让地铁重获新生！",
-   "id": "games:steam:4637490",
+   "signal_note": "「Apex」系列",
+   "summary": "A physics-driven arcade racer where racing, drifting, and stunting come together. Compete on global leaderboards, build and share your own tracks, customize you",
+   "id": "games:steam:2638250",
    "media": "games",
-   "title": "地铁永不停歇",
+   "title": "Apex Rush",
    "score": 52,
-   "reason": "你在玩的「地铁」系列出新作了。"
+   "reason": "你在玩的「Apex」系列出新作了。"
   }
  ]
 }
