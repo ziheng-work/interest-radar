@@ -195,6 +195,27 @@ def fetch_games(taste, cross_seeds):
             uniq.append(c)
     uniq = [_enrich_game(c) for c in uniq[:40]]
 
+    # 系列新作还要和你在玩的那款同一个开发商：「地铁永不停歇」名字以“地铁”开头，但不是 4A Games 的地铁系列
+    seeds = cfg.get("seeds", [])
+    def series_devs(series):
+        mine = [_norm(s["title"]) for s in seeds if _norm(s["title"]).startswith(_norm(series))]
+        def is_mine(title):
+            n = _norm(title)
+            return len(n) >= 2 and any(sn == n or sn.startswith(n) for sn in mine)
+        devs = {d for c in uniq if c["signal_note"] == f"「{series}」系列" and is_mine(c["title"]) for d in c["creators"]}
+        for s in seeds:  # 系列搜索里没出现你在玩的那款，就单独查一次它的开发商
+            if devs or not any(_norm(s["title"]) == sn for sn in mine):
+                continue
+            res = get_json(f"{STEAM}/storesearch/", {"term": s["title"].split(" ")[0], "l": "schinese", "cc": "CN"}) or {}
+            hit = next((it for it in res.get("items", []) if is_mine(it.get("name", ""))), None)
+            if hit:
+                devs |= set(_enrich_game(_game_from_item(hit, "新作"))["creators"])
+        return devs
+    for series in cfg.get("series", []):
+        devs = series_devs(series)
+        if devs:  # 查不到你在玩的那款时不过滤，宁可多推也不漏掉
+            uniq = [c for c in uniq if c["signal_note"] != f"「{series}」系列" or set(c["creators"]) & devs]
+
     # 系列新作只要近一年发售或还没发售的，老作品不算“新”
     def recent(c):
         m = re.search(r"(\d{4})\s*年\s*(\d{1,2})\s*月", c["date"]) or re.search(r"(\d{4})-(\d{1,2})", c["date"])
