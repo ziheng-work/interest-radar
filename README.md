@@ -61,33 +61,26 @@ GitHub Pages 页面 → 我点“感兴趣 / 不感兴趣”→ 导出到 feedba
 
 > 自用两周后把数据补在这里。
 
-## 自己部署
+## 自己用一份
 
-1. Fork 本仓库，改 `taste.yaml`，换成你自己的口味。
-2. 仓库 Settings → Secrets and variables → Actions，添加：
+任何人都可以用，不用写代码，大约 20 分钟：Fork 仓库 → 打开自动运行和网页 → 在**设置页**导入自己的豆瓣口味 → 填几个免费的 key。
 
-   | 名称 | 类型 | 必填 | 说明 |
-   |---|---|---|---|
-   | `TMDB_API_KEY` | Secret | 电影必填 | themoviedb.org 免费申请，v3 key 或 v4 令牌都行 |
-   | `GOOGLE_BOOKS_KEY` | Secret | 书强烈建议 | Google Cloud 免费启用 Books API；不填会和所有人共用额度，经常被限流 |
-   | `LLM_API_KEY` | Secret | 可选 | 不填就用规则打分 |
-   | `LLM_BASE_URL` | Variable | 可选 | 默认 `https://api.deepseek.com`，Kimi、通义等 OpenAI 兼容接口都可以 |
-   | `LLM_MODEL` | Variable | 可选 | 默认 `deepseek-chat` |
+👉 **[使用指南](使用指南.md)**（一步一步，带常见问题）
 
-   游戏数据用的是 Steam 公开接口，不需要 key。
-3. Settings → Pages：Source 选 `Deploy from a branch`，分支选 `main`，目录选 `/docs`。
-4. Actions → 每日简报 → Run workflow，手动跑一次。
+- 设置页：`https://你的用户名.github.io/interest-radar/setup.html`，网页表单，不用手写配置
+- **豆瓣导出书签**：在自己已登录的豆瓣页面上点一下，就能读出看过、想看和评分，自动填进设置页。读取只在自己的浏览器里进行，不经过任何服务器（豆瓣没有开放接口，也不建议把登录凭证交给服务器）
 
-本地运行：
+开发者本地运行：
 
 ```bash
 pip install -r requirements.txt
 python -m tests.test_offline   # 离线测试，不联网
-python -m radar.build          # 真跑，需要先设好上面的环境变量
+python -m radar.build          # 真跑，需要先设好环境变量（见使用指南第 5 步）
 ```
 
 ## 下一步
 
 - **演出**：我常听カネコアヤノ、チャットモンチー，常去看 Live。想加一类“演出”，提醒巡演和 Live 信息。难点是演出数据没有公开接口。
+- **豆瓣书签的维护**：已在我的账号上实测电影、读书、游戏三类；豆瓣改版时需要跟着更新解析规则
 - **反馈不用手动导出**：现在要导出文件、再放进仓库；以后改成点一下就直接写回。
 - **评测**：用两周的反馈数据，比较规则打分和大模型打分的命中率。
