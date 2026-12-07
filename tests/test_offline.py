@@ -29,7 +29,10 @@ FAKE = {
         {"id": 412020, "name": "地铁：离乡", "price": {"initial": 9800, "final": 9800}}]},
     "storesearch:Apex": {"items": [
         {"id": 666, "name": "Apex Legends 2", "price": {"initial": 0, "final": 0}},
-        {"id": 1172470, "name": "Apex Legends", "price": {"initial": 0, "final": 0}}]},
+        {"id": 1172470, "name": "Apex Legends™", "price": {"initial": 0, "final": 0}},
+        {"id": 2638250, "name": "Apex Rush", "price": {"initial": 3800, "final": 3800}}]},
+    "appdetails:2638250": {"genres": [{"description": "竞速"}], "developers": ["Thunderboom Studios"],
+                           "release_date": {"coming_soon": True, "date": "2027 年"}},
     "appdetails:666": {"genres": [{"description": "射击"}], "developers": ["Respawn"],
                        "release_date": {"coming_soon": True, "date": "2027 年"}},
     "appdetails:1172470": {"genres": [{"description": "射击"}], "developers": ["Respawn"],
@@ -99,6 +102,7 @@ def main():
     assert "地铁2033 回归" not in titles, "老系列作品不该推"
     assert "幽灵地铁" not in titles, "名字里带“地铁”但不是同系列"
     assert "Apex Legends 2" in titles, "另一个系列（不同开发商）不该被地铁的开发商误伤"
+    assert "Apex Rush" not in titles, "Steam 名字带 ™ 时也要认出你在玩的那款，才能按开发商过滤"
     assert "地铁永不停歇" not in titles, "名字以“地铁”开头但开发商不同，不是同系列"
     assert "地铁：离乡" not in titles, "自己在玩的游戏不该被推"
     assert "Red Dead Redemption 2" not in titles, "只是打折、和口味无关的不该推"
