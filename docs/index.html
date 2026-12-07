@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>兴趣雷达 · 每日书影游简报</title>
+<style>
+  :root {
+    --bg: #f6f4ef; --card: #fffdf8; --ink: #1f1d1a; --sub: #6b665d; --line: #e4dfd4;
+    --books: #8a5a2b; --movies: #2f5d62; --games: #5b4a8a; --accent: #c2410c;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #171614; --card: #201f1c; --ink: #ece8e0; --sub: #9d978b; --line: #34322d;
+            --books: #d9a46b; --movies: #7fb7bc; --games: #b0a0e0; --accent: #f97316; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 15px/1.6 -apple-system, "PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 28px 18px 60px; }
+  header { display: flex; justify-content: space-between; align-items: flex-end; gap: 12px; flex-wrap: wrap;
+           border-bottom: 2px solid var(--ink); padding-bottom: 12px; }
+  h1 { margin: 0; font-size: 26px; letter-spacing: .02em; }
+  h1 small { display: block; font-size: 13px; color: var(--sub); font-weight: 400; margin-top: 2px; }
+  select, button { font: inherit; color: var(--ink); background: var(--card); border: 1px solid var(--line);
+                   border-radius: 8px; padding: 5px 10px; cursor: pointer; }
+  .bar { display: flex; gap: 8px; flex-wrap: wrap; margin: 16px 0 6px; }
+  .tab { border-radius: 999px; padding: 4px 14px; }
+  .tab.on { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+  .stats { color: var(--sub); font-size: 13px; margin: 4px 0 18px; }
+  .card { display: grid; grid-template-columns: 92px 1fr; gap: 16px; background: var(--card);
+          border: 1px solid var(--line); border-left: 4px solid var(--c); border-radius: 12px;
+          padding: 14px; margin-bottom: 12px; }
+  .card.voted-like { box-shadow: inset 0 0 0 2px var(--c); }
+  .card.voted-dislike { opacity: .45; }
+  .cover { width: 92px; height: 128px; object-fit: cover; border-radius: 6px; background: var(--line); }
+  .games .cover { height: 43px; width: 92px; }
+  .top { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+  .badge { font-size: 12px; padding: 1px 8px; border-radius: 999px; border: 1px solid var(--c); color: var(--c); }
+  .signal { background: var(--c); color: var(--card); border-color: var(--c); }
+  .title { font-size: 17px; font-weight: 600; color: var(--ink); text-decoration: none; }
+  .title:hover { text-decoration: underline; }
+  .reason { margin: 6px 0 4px; font-size: 15px; }
+  .meta { font-size: 12.5px; color: var(--sub); }
+  .acts { display: flex; gap: 6px; margin-top: 8px; }
+  .acts button { font-size: 13px; padding: 2px 10px; }
+  .acts button.on { background: var(--c); color: var(--card); border-color: var(--c); }
+  .empty { color: var(--sub); text-align: center; padding: 50px 0; }
+  details { margin-top: 30px; border-top: 1px solid var(--line); padding-top: 14px; }
+  summary { cursor: pointer; font-weight: 600; }
+  table { border-collapse: collapse; margin-top: 10px; font-size: 14px; }
+  td, th { border-bottom: 1px solid var(--line); padding: 4px 14px 4px 0; text-align: left; }
+  .foot { color: var(--sub); font-size: 12.5px; margin-top: 10px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>兴趣雷达<small>每天替你扫一遍新书、新片、新游戏、改编和打折，只留和你口味有关的</small></h1>
+    <div><select id="date" aria-label="选择日期"></select></div>
+  </header>
+
+  <div class="bar" id="tabs"></div>
+  <div class="stats" id="stats"></div>
+  <main id="list"></main>
+
+  <details id="evalBox">
+    <summary>推荐准不准</summary>
+    <p class="foot">点“感兴趣 / 不感兴趣”后，按“导出反馈”下载文件，放进仓库的 <code>feedback/</code> 文件夹。
+      第二天的推荐会参考它，命中率也会更新在这里。</p>
+    <p><button id="export">导出反馈（<span id="fbCount">0</span> 条）</button></p>
+    <div id="eval"></div>
+  </details>
+</div>
+
+<script>
+const MEDIA = { books: "书", movies: "电影", games: "游戏" };
+const COLORS = { books: "var(--books)", movies: "var(--movies)", games: "var(--games)" };
+let report = null, tab = "all";
+
+// 反馈存在本机浏览器里（只是个人便利功能，可能被清掉，所以要定期导出）
+const store = {
+  get() { try { return JSON.parse(localStorage.getItem("radar-feedback") || "{}"); } catch { return {}; } },
+  set(v) { try { localStorage.setItem("radar-feedback", JSON.stringify(v)); } catch {} },
+};
+
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+async function getJSON(path) {
+  const r = await fetch(path + "?t=" + Date.now());
+  if (!r.ok) throw new Error(path);
+  return r.json();
+}
+
+function meta(c) {
+  const bits = [];
+  if (c.date) bits.push(esc(c.date));
+  if (c.creators?.length) bits.push(esc(c.creators.slice(0, 2).join(" / ")));
+  if (c.tags?.length) bits.push(esc(c.tags.slice(0, 3).join(" · ")));
+  if (c.rating) bits.push(esc(`评分 ${c.rating}${c.rating_count ? `（${c.rating_count} 人）` : ""}`));
+  const p = c.price;
+  if (p) bits.push(p.discount ? `¥${+p.final} <s>¥${+p.original}</s> -${+p.discount}%` : (p.final ? `¥${+p.final}` : "免费"));
+  return bits.join("　");
+}
+
+function render() {
+  const fb = store.get();
+  const items = report.items.filter(c => tab === "all" || c.media === tab);
+  const counts = Object.fromEntries(Object.keys(MEDIA).map(m => [m, report.items.filter(c => c.media === m).length]));
+  document.getElementById("tabs").innerHTML =
+    [["all", `全部 ${report.items.length}`], ...Object.entries(MEDIA).map(([k, v]) => [k, `${v} ${counts[k]}`])]
+      .map(([k, label]) => `<button class="tab ${tab === k ? "on" : ""}" data-tab="${k}">${label}</button>`).join("");
+  const s = report.stats || {};
+  document.getElementById("stats").textContent =
+    Object.entries(MEDIA).map(([k, v]) => s[k] ? `${v}：扫了 ${s[k].fetched} 条，推 ${s[k].picked}` : "").filter(Boolean).join("　|　") +
+    `　·　${report.date} 生成`;
+  document.getElementById("list").innerHTML = items.length ? items.map(c => {
+    const vote = fb[c.id]?.vote;
+    return `<article class="card ${c.media} ${vote ? "voted-" + vote : ""}" style="--c:${COLORS[c.media]}">
+      ${c.image ? `<img class="cover" src="${esc(c.image)}" alt="" loading="lazy" onerror="this.style.visibility='hidden'">` : `<div class="cover"></div>`}
+      <div>
+        <div class="top">
+          <span class="badge">${MEDIA[c.media]}</span>
+          <span class="badge signal">${esc(c.signal)}${c.signal_note ? " · " + esc(c.signal_note) : ""}</span>
+        </div>
+        <a class="title" href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.title)}</a>
+        ${c.original_title && c.original_title !== c.title ? `<span class="meta">　${esc(c.original_title)}</span>` : ""}
+        <p class="reason">${esc(c.reason)}</p>
+        <div class="meta">${meta(c)}</div>
+        <div class="acts">
+          <button data-id="${esc(c.id)}" data-vote="like" class="${vote === "like" ? "on" : ""}">感兴趣</button>
+          <button data-id="${esc(c.id)}" data-vote="dislike" class="${vote === "dislike" ? "on" : ""}">不感兴趣</button>
+        </div>
+      </div></article>`;
+  }).join("") : `<p class="empty">今天这一类没有值得推的，宁缺毋滥。</p>`;
+  document.getElementById("fbCount").textContent = Object.keys(fb).length;
+}
+
+document.addEventListener("click", e => {
+  const t = e.target.closest("[data-tab]");
+  if (t) { tab = t.dataset.tab; return render(); }
+  const b = e.target.closest("[data-vote]");
+  if (b) {
+    const fb = store.get(), c = report.items.find(x => x.id === b.dataset.id);
+    if (fb[c.id]?.vote === b.dataset.vote) delete fb[c.id];
+    else fb[c.id] = { vote: b.dataset.vote, title: c.title, media: c.media, signal: c.signal, date: report.date };
+    store.set(fb); render();
+  }
+});
+
+document.getElementById("export").onclick = () => {
+  const blob = new Blob([JSON.stringify({ exported_at: new Date().toISOString(), items: store.get() }, null, 1)],
+                        { type: "application/json" });
+  const a = Object.assign(document.createElement("a"),
+    { href: URL.createObjectURL(blob), download: `feedback-${new Date().toISOString().slice(0, 10)}.json` });
+  a.click();
+};
+
+async function load(date) {
+  try { report = await getJSON(`data/${date}.json`); }
+  catch { report = { date, items: [], stats: {} }; }
+  render();
+}
+
+(async () => {
+  let dates = [];
+  try { dates = (await getJSON("data/index.json")).dates; } catch {}
+  const sel = document.getElementById("date");
+  sel.innerHTML = dates.map(d => `<option>${d}</option>`).join("");
+  sel.onchange = () => load(sel.value);
+  if (dates.length) await load(dates[0]);
+  else document.getElementById("list").innerHTML = `<p class="empty">还没有简报，等第一次自动运行。</p>`;
+  try {
+    const ev = await getJSON("data/eval.json");
+    document.getElementById("eval").innerHTML = `<p class="foot">共推荐 ${ev.shown} 条，有反馈 ${ev.rated} 条</p>
+      <table><tr><th>分组</th><th>感兴趣</th><th>有反馈</th><th>命中率</th></tr>${ev.rows.map(r =>
+        `<tr><td>${esc(r.group)}</td><td>${r.liked}</td><td>${r.rated}</td><td>${r.hit_rate == null ? "-" : Math.round(r.hit_rate * 100) + "%"}</td></tr>`).join("")}</table>`;
+  } catch { document.getElementById("eval").innerHTML = `<p class="foot">还没有反馈数据。</p>`; }
+})();
+</script>
+</body>
+</html>
