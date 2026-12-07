@@ -23,7 +23,8 @@ FAKE = {
     },
     "storesearch:地铁": {"items": [
         {"id": 2590240, "name": "地铁2039 ", "price": {"initial": 29800, "final": 29800}},
-        {"id": 286690, "name": "地铁2033 回归", "price": {"initial": 6800, "final": 6800}}]},
+        {"id": 286690, "name": "地铁2033 回归", "price": {"initial": 6800, "final": 6800}},
+        {"id": 444, "name": "幽灵地铁", "price": {"initial": 2200, "final": 2200}}]},
     "storesearch:迷宫饭": {"items": [{"id": 333, "name": "迷宫饭 DELICIOUS IN DUNGEON", "price": {"initial": 9800, "final": 9800}}]},
     "appdetails:2590240": {"genres": [{"description": "动作"}, {"description": "冒险"}], "developers": ["4A Games"],
                            "release_date": {"coming_soon": True, "date": "2027 年 2 月 4 日"},
@@ -83,6 +84,8 @@ def main():
 
     assert "地铁2039" in titles and titles["地铁2039"]["signal"] == "系列新作", "系列新作应识别"
     assert "地铁2033 回归" not in titles, "老系列作品不该推"
+    assert "幽灵地铁" not in titles, "名字里带“地铁”但不是同系列"
+    assert "Red Dead Redemption 2" not in titles, "只是打折、和口味无关的不该推"
     assert "是枝裕和新片" in titles, "关注导演的新片应推"
     assert "严歌苓新长篇" in titles, "关注作者的新书应推"
     assert all(c["reason"] for c in report["items"])
