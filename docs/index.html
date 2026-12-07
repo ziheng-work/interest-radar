@@ -21,6 +21,8 @@
            border-bottom: 2px solid var(--ink); padding-bottom: 12px; }
   h1 { margin: 0; font-size: 26px; letter-spacing: .02em; }
   h1 small { display: block; font-size: 13px; color: var(--sub); font-weight: 400; margin-top: 2px; }
+  .hd-r { display: flex; gap: 10px; align-items: center; }
+  .setlink { color: var(--sub); font-size: 14px; }
   select, button { font: inherit; color: var(--ink); background: var(--card); border: 1px solid var(--line);
                    border-radius: 8px; padding: 5px 10px; cursor: pointer; }
   .bar { display: flex; gap: 8px; flex-wrap: wrap; margin: 16px 0 6px; }
@@ -56,7 +58,7 @@
 <div class="wrap">
   <header>
     <h1>兴趣雷达<small>每天替你扫一遍新书、新片、新游戏、改编和打折，只留和你口味有关的</small></h1>
-    <div><select id="date" aria-label="选择日期"></select></div>
+    <div class="hd-r"><a href="setup.html" class="setlink">设置口味</a> <select id="date" aria-label="选择日期"></select></div>
   </header>
 
   <div class="bar" id="tabs"></div>
@@ -168,7 +170,7 @@ async function load(date) {
   sel.innerHTML = dates.map(d => `<option>${d}</option>`).join("");
   sel.onchange = () => load(sel.value);
   if (dates.length) await load(dates[0]);
-  else document.getElementById("list").innerHTML = `<p class="empty">还没有简报，等第一次自动运行。</p>`;
+  else document.getElementById("list").innerHTML = `<p class="empty">还没有简报。先去 <a href="setup.html">设置口味</a>，再到仓库的 Actions 里运行一次“每日简报”。</p>`;
   try {
     const ev = await getJSON("data/eval.json");
     document.getElementById("eval").innerHTML = `<p class="foot">共推荐 ${ev.shown} 条，有反馈 ${ev.rated} 条</p>
