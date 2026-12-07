@@ -24,13 +24,26 @@ FAKE = {
     "storesearch:地铁": {"items": [
         {"id": 2590240, "name": "地铁2039 ", "price": {"initial": 29800, "final": 29800}},
         {"id": 286690, "name": "地铁2033 回归", "price": {"initial": 6800, "final": 6800}},
-        {"id": 444, "name": "幽灵地铁", "price": {"initial": 2200, "final": 2200}}]},
+        {"id": 444, "name": "幽灵地铁", "price": {"initial": 2200, "final": 2200}},
+        {"id": 555, "name": "地铁永不停歇", "price": {"initial": 5000, "final": 5000}},
+        {"id": 412020, "name": "地铁：离乡", "price": {"initial": 9800, "final": 9800}}]},
+    "storesearch:Apex": {"items": [
+        {"id": 666, "name": "Apex Legends 2", "price": {"initial": 0, "final": 0}},
+        {"id": 1172470, "name": "Apex Legends", "price": {"initial": 0, "final": 0}}]},
+    "appdetails:666": {"genres": [{"description": "射击"}], "developers": ["Respawn"],
+                       "release_date": {"coming_soon": True, "date": "2027 年"}},
+    "appdetails:1172470": {"genres": [{"description": "射击"}], "developers": ["Respawn"],
+                           "release_date": {"coming_soon": False, "date": "2020 年 11 月 5 日"}},
     "storesearch:迷宫饭": {"items": [{"id": 333, "name": "迷宫饭 DELICIOUS IN DUNGEON", "price": {"initial": 9800, "final": 9800}}]},
     "appdetails:2590240": {"genres": [{"description": "动作"}, {"description": "冒险"}], "developers": ["4A Games"],
                            "release_date": {"coming_soon": True, "date": "2027 年 2 月 4 日"},
                            "short_description": "后末日之下，踏上一场直抵莫斯科黑暗腹地的苦痛之旅"},
     "appdetails:286690": {"genres": [{"description": "动作"}], "developers": ["4A Games"],
                           "release_date": {"coming_soon": False, "date": "2014 年 8 月 25 日"}},
+    "appdetails:555": {"genres": [{"description": "模拟"}], "developers": ["ArcoDev"],
+                       "release_date": {"coming_soon": True, "date": "2027 年"}},
+    "appdetails:412020": {"genres": [{"description": "射击"}], "developers": ["4A Games"],
+                          "release_date": {"coming_soon": False, "date": "2019 年 2 月 15 日"}},
     "appdetails:222": {"genres": [{"description": "射击"}, {"description": "生存"}], "developers": ["Indie"],
                        "release_date": {"coming_soon": False, "date": "2026 年 11 月 20 日"}},
     "genre/movie/list": {"genres": [{"id": 18, "name": "剧情"}, {"id": 10751, "name": "家庭"}, {"id": 16, "name": "动画"}]},
@@ -85,6 +98,9 @@ def main():
     assert "地铁2039" in titles and titles["地铁2039"]["signal"] == "系列新作", "系列新作应识别"
     assert "地铁2033 回归" not in titles, "老系列作品不该推"
     assert "幽灵地铁" not in titles, "名字里带“地铁”但不是同系列"
+    assert "Apex Legends 2" in titles, "另一个系列（不同开发商）不该被地铁的开发商误伤"
+    assert "地铁永不停歇" not in titles, "名字以“地铁”开头但开发商不同，不是同系列"
+    assert "地铁：离乡" not in titles, "自己在玩的游戏不该被推"
     assert "Red Dead Redemption 2" not in titles, "只是打折、和口味无关的不该推"
     assert "是枝裕和新片" in titles, "关注导演的新片应推"
     assert "严歌苓新长篇" in titles, "关注作者的新书应推"
