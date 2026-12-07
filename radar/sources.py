@@ -21,7 +21,7 @@ def _days_ago(n):
 
 
 def _norm(s):
-    return re.sub(r"[\s·:：,，.。!！?？'\"“”《》()（）\-—_]", "", (s or "").lower())
+    return re.sub(r"[\s·:：,，.。!！?？'\"“”《》()（）\-—_™®©]", "", (s or "").lower())
 
 
 def _title_match(seed, title):
