@@ -34,7 +34,7 @@ def rule_score(c, cfg):
     elif c["signal"] == "冷门佳作":
         reason = "评分不低但看过的人不多，热门榜上刷不到。"
     else:
-        reason = f"{c['signal']}，和你的口味有一点交集，先放这里备选。"
+        return 0, ""  # 和口味没有任何交集的（比如只是在打折的大作）不推
     if c.get("price") and c["price"].get("discount"):
         zhe = (100 - c['price']['discount']) / 10
         reason += f" 现在打 {zhe:g} 折，¥{c['price']['final']:.0f}。"
