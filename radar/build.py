@@ -67,7 +67,10 @@ def main():
         raw = fetch(taste, cross)
         seen, cands = set(), []
         for c in raw:
-            if c["id"] in seen or c["id"] in skip or _norm(c["title"]) in seed_titles or not c["title"]:
+            n = _norm(c["title"])
+            # 豆瓣标题常带原名（“地铁：离乡 Metro Exodus”），所以候选名是种子名的开头也算同一部
+            known = n in seed_titles or (len(n) >= 2 and any(s.startswith(n) for s in seed_titles))
+            if c["id"] in seen or c["id"] in skip or known or not c["title"]:
                 continue
             if media == "movies" and c.get("rating") and (c.get("rating_count") or 0) >= 20 \
                     and c["rating"] < cfg.get("min_rating", 0):
