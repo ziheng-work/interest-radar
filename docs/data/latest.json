@@ -1,6 +1,6 @@
 {
- "date": "2026-12-07",
- "generated_at": "2026-12-07T14:28:21+00:00",
+ "date": "2026-12-08",
+ "generated_at": "2026-12-08T10:53:46+00:00",
  "stats": {
   "books": {
    "fetched": 0,
@@ -16,39 +16,10 @@
   },
   "games": {
    "fetched": 32,
-   "candidates": 32,
-   "picked": 1,
+   "candidates": 31,
+   "picked": 0,
    "engine": "rule"
   }
  },
- "items": [
-  {
-   "original_title": "",
-   "date": "2027 年 2 月 4 日",
-   "creators": [
-    "4A Games"
-   ],
-   "tags": [
-    "动作",
-    "冒险"
-   ],
-   "rating": null,
-   "rating_count": null,
-   "price": {
-    "final": 298.0,
-    "original": 298.0,
-    "discount": 0
-   },
-   "url": "https://store.steampowered.com/app/2590240/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2590240/f7dec13c8ffcbd8eaf5c058d93cb006f64ecd179/capsule_231x87_schinese.jpg?t=1792741532",
-   "signal": "系列新作",
-   "signal_note": "「地铁」系列",
-   "summary": "《地铁2039》是 4A Games 推出的又一款里程碑式第一人称射击游戏，依旧延续了广受好评的重叙事风格。后末日之下，踏上一场直抵莫斯科黑暗腹地的苦痛之旅，在事关地铁存亡的争斗中寻找出路。",
-   "id": "games:steam:2590240",
-   "media": "games",
-   "title": "地铁2039",
-   "score": 52,
-   "reason": "你在玩的「地铁」系列出新作了。"
-  }
- ]
+ "items": []
 }

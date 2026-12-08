@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-08",
+ "generated_at": "2026-12-08T10:53:46+00:00",
+ "stats": {
+  "books": {
+   "fetched": 0,
+   "candidates": 0,
+   "picked": 0,
+   "engine": "rule"
+  },
+  "movies": {
+   "fetched": 0,
+   "candidates": 0,
+   "picked": 0,
+   "engine": "rule"
+  },
+  "games": {
+   "fetched": 32,
+   "candidates": 31,
+   "picked": 0,
+   "engine": "rule"
+  }
+ },
+ "items": []
+}
