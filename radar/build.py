@@ -10,7 +10,7 @@ import os
 import yaml
 
 from . import sources
-from .rank import rank, MEDIA_CN
+from .rank import rank, MEDIA_CN, _profile
 from .sources import _norm
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -60,7 +60,7 @@ def main():
         seed_titles |= {_norm(t) for t in taste.get(m, {}).get("wish", [])}
         seed_titles |= {_norm(s["title"]) for s in taste.get(m, {}).get("dislikes", [])}
 
-    items, stats = [], {}
+    items, stats, all_cands = [], {}, {}
     for media, fetch in FETCHERS.items():
         cfg = taste.get(media, {})
         cross = [s for s in all_seeds if s["media"] != media]  # 拿别的媒介的种子去找改编
@@ -79,12 +79,17 @@ def main():
             cands.append(c)
         picks, engine = rank(media, cands, cfg, fb_by_media, limits.get(media, 5))
         items += picks
+        all_cands[media] = cands  # 没选上的也留着：网页上可以用访客自己的大模型 key 重新挑
         stats[media] = {"fetched": len(raw), "candidates": len(cands), "picked": len(picks), "engine": engine}
         print(f"[{MEDIA_CN[media]}] 拉到 {len(raw)} 条，去重过滤后 {len(cands)} 条，推荐 {len(picks)} 条（{engine}）")
 
     today = dt.date.today().isoformat()
     report = {"date": today, "generated_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
-              "stats": stats, "items": items}
+              "stats": stats, "items": items,
+              # 给网页“用自己的 key 重新挑”用：全部候选 + 口味描述 + 每类上限
+              "candidates": all_cands,
+              "profile": {m: _profile(taste.get(m, {})) for m in FETCHERS},
+              "limits": {m: limits.get(m, 5) for m in FETCHERS}}
     os.makedirs(DATA, exist_ok=True)
     for name in (f"{today}.json", "latest.json"):
         with open(os.path.join(DATA, name), "w", encoding="utf-8") as f:

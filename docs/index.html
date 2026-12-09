@@ -52,6 +52,17 @@
   table { border-collapse: collapse; margin-top: 10px; font-size: 14px; }
   td, th { border-bottom: 1px solid var(--line); padding: 4px 14px 4px 0; text-align: left; }
   .foot { color: var(--sub); font-size: 12.5px; margin-top: 10px; }
+  .ai { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; margin-top: 16px; }
+  .ai-row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+  .ai-run { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .ai .hint { color: var(--sub); font-size: 13px; }
+  .ai details { margin-top: 8px; border-top: 0; padding-top: 0; }
+  .ai summary { font-weight: 400; font-size: 14px; color: var(--sub); }
+  .ai-form { display: grid; grid-template-columns: 90px 1fr; gap: 8px 10px; align-items: center; margin-top: 10px; font-size: 14px; }
+  .ai-form input[type=text], .ai-form input[type=password], .ai-form select { width: 100%; font: inherit; color: var(--ink);
+    background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 5px 8px; }
+  #aiStatus.err { color: var(--accent); }
+  @media (max-width: 520px) { .ai-form { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
@@ -60,6 +71,31 @@
     <h1>兴趣雷达<small>每天替你扫一遍新书、新片、新游戏、改编和打折，只留和你口味有关的</small></h1>
     <div class="hd-r"><a href="setup.html" class="setlink">设置口味</a> <select id="date" aria-label="选择日期"></select></div>
   </header>
+
+  <section class="ai" id="ai">
+    <div class="ai-row">
+      <button class="ai-run" id="aiRun">用我的大模型 key 重新挑</button>
+      <button id="aiBack" hidden>看每日简报</button>
+      <span class="hint" id="aiStatus"></span>
+    </div>
+    <details id="aiSet">
+      <summary>设置 key（只存在你这个浏览器里，直接发给你选的服务商，不经过任何服务器）</summary>
+      <div class="ai-form">
+        <label for="aiProv">服务商</label>
+        <select id="aiProv"></select>
+        <label for="aiBase">接口地址</label>
+        <input type="text" id="aiBase" placeholder="https://api.deepseek.com">
+        <label for="aiModel">模型</label>
+        <input type="text" id="aiModel" placeholder="deepseek-chat">
+        <label for="aiKey">API key</label>
+        <input type="password" id="aiKey" placeholder="sk-..." autocomplete="off">
+        <span></span>
+        <label class="hint"><input type="checkbox" id="aiRemember" checked> 记住在这个浏览器（公用电脑请取消）</label>
+      </div>
+      <p class="foot">会把今天的候选和你的口味（设置页填过就用你的，没填过用仓库主人的）发给这家服务商打分，费用记在你的 key 上。
+        智谱等不允许网页直接调用的服务商用不了。</p>
+    </details>
+  </section>
 
   <div class="bar" id="tabs"></div>
   <div class="stats" id="stats"></div>
@@ -104,17 +140,23 @@ function meta(c) {
   return bits.join("　");
 }
 
+// 当前显示的是每日简报，还是访客用自己 key 挑出的“AI 精选”
+let ai = null;  // { model, items }
+const shown = () => (ai ? ai.items : report.items);
+
 function render() {
-  const fb = store.get();
-  const items = report.items.filter(c => tab === "all" || c.media === tab);
-  const counts = Object.fromEntries(Object.keys(MEDIA).map(m => [m, report.items.filter(c => c.media === m).length]));
+  const fb = store.get(), all = shown();
+  const items = all.filter(c => tab === "all" || c.media === tab);
+  const counts = Object.fromEntries(Object.keys(MEDIA).map(m => [m, all.filter(c => c.media === m).length]));
   document.getElementById("tabs").innerHTML =
-    [["all", `全部 ${report.items.length}`], ...Object.entries(MEDIA).map(([k, v]) => [k, `${v} ${counts[k]}`])]
+    [["all", `全部 ${all.length}`], ...Object.entries(MEDIA).map(([k, v]) => [k, `${v} ${counts[k]}`])]
       .map(([k, label]) => `<button class="tab ${tab === k ? "on" : ""}" data-tab="${k}">${label}</button>`).join("");
   const s = report.stats || {};
-  document.getElementById("stats").textContent =
-    Object.entries(MEDIA).map(([k, v]) => s[k] ? `${v}：扫了 ${s[k].fetched} 条，推 ${s[k].picked}` : "").filter(Boolean).join("　|　") +
-    `　·　${report.date} 生成`;
+  document.getElementById("stats").textContent = ai
+    ? `AI 精选：${ai.model} 从 ${Object.values(report.candidates || {}).reduce((a, x) => a + x.length, 0)} 条候选里挑出 ${all.length} 条　·　${report.date}`
+    : Object.entries(MEDIA).map(([k, v]) => s[k] ? `${v}：扫了 ${s[k].fetched} 条，推 ${s[k].picked}` : "").filter(Boolean).join("　|　") +
+      `　·　${report.date} 生成`;
+  document.getElementById("aiBack").hidden = !ai;
   document.getElementById("list").innerHTML = items.length ? items.map(c => {
     const vote = fb[c.id]?.vote;
     return `<article class="card ${c.media} ${vote ? "voted-" + vote : ""}" style="--c:${COLORS[c.media]}">
@@ -142,7 +184,7 @@ document.addEventListener("click", e => {
   if (t) { tab = t.dataset.tab; return render(); }
   const b = e.target.closest("[data-vote]");
   if (b) {
-    const fb = store.get(), c = report.items.find(x => x.id === b.dataset.id);
+    const fb = store.get(), c = shown().find(x => x.id === b.dataset.id);
     if (fb[c.id]?.vote === b.dataset.vote) delete fb[c.id];
     else fb[c.id] = { vote: b.dataset.vote, title: c.title, media: c.media, signal: c.signal, date: report.date };
     store.set(fb); render();
@@ -160,8 +202,151 @@ document.getElementById("export").onclick = () => {
 async function load(date) {
   try { report = await getJSON(`data/${date}.json`); }
   catch { report = { date, items: [], stats: {} }; }
+  ai = null;
+  try { ai = JSON.parse(localStorage.getItem("radar-ai-" + date) || "null"); } catch {}
+  aiStatus(ai ? "这是你之前用自己的 key 挑的结果，可以再挑一次。" : "");
   render();
 }
+
+// ---------------------------------------------------------------- 用访客自己的大模型 key 重新挑
+// 和 radar/rank.py 的 PROMPT、门槛、多样性规则保持一致
+const PROVIDERS = {
+  deepseek: ["DeepSeek", "https://api.deepseek.com", "deepseek-chat"],
+  moonshot: ["Kimi（月之暗面）", "https://api.moonshot.cn/v1", "moonshot-v1-8k"],
+  qwen: ["通义千问（阿里云百炼）", "https://dashscope.aliyuncs.com/compatible-mode/v1", "qwen-plus"],
+  siliconflow: ["硅基流动", "https://api.siliconflow.cn/v1", "deepseek-ai/DeepSeek-V3"],
+  openai: ["OpenAI", "https://api.openai.com/v1", "gpt-4o-mini"],
+  custom: ["其他（OpenAI 兼容接口）", "", ""],
+};
+const $ = id => document.getElementById(id);
+const aiStatus = (t, err) => { $("aiStatus").textContent = t; $("aiStatus").className = "hint" + (err ? " err" : ""); };
+const llmStore = {
+  get() { try { return JSON.parse(localStorage.getItem("radar-llm") || "{}"); } catch { return {}; } },
+  set(v) { try { v ? localStorage.setItem("radar-llm", JSON.stringify(v)) : localStorage.removeItem("radar-llm"); } catch {} },
+};
+let sessionKey = "";  // 不记住时，key 只留在这一页的内存里
+
+$("aiProv").innerHTML = Object.entries(PROVIDERS).map(([k, [name]]) => `<option value="${k}">${name}</option>`).join("");
+(() => {
+  const s = llmStore.get();
+  $("aiProv").value = s.prov || "deepseek";
+  $("aiBase").value = s.base ?? PROVIDERS[$("aiProv").value][1];
+  $("aiModel").value = s.model ?? PROVIDERS[$("aiProv").value][2];
+  $("aiKey").value = s.key || "";
+  sessionKey = s.key || "";
+  $("aiRemember").checked = !s.prov || !!s.key;
+})();
+$("aiProv").onchange = () => { const [, b, m] = PROVIDERS[$("aiProv").value]; $("aiBase").value = b; $("aiModel").value = m; saveLLM(); };
+const saveLLM = () => {
+  const v = { prov: $("aiProv").value, base: $("aiBase").value.trim(), model: $("aiModel").value.trim(), key: $("aiKey").value.trim() };
+  sessionKey = v.key;
+  llmStore.set($("aiRemember").checked ? v : { ...v, key: "" });
+};
+["aiBase", "aiModel", "aiKey"].forEach(id => $(id).addEventListener("input", saveLLM));
+$("aiRemember").onchange = saveLLM;
+
+const PROMPT = (media, profile, feedback, cands) => `你是一个懂书、电影和游戏的朋友，帮用户每天从候选里挑出真正值得关注的${media}。
+
+用户口味：
+${profile}
+
+用户最近的反馈（感兴趣 / 不感兴趣）：
+${feedback}
+
+候选（JSON，每条有 id、标题、类型标签、创作者、评分、出现原因 signal）：
+${cands}
+
+要求：
+1. 给每条候选打 0–100 分，表示用户会感兴趣的可能性。和口味无关的大众热门要压低分。
+2. 只为分数 ≥ 60 的写推荐理由：一句中文，不超过 40 字，要具体到用户喜欢的哪部作品或哪一点，
+   例如“和你喜欢的《白夜行》一样，靠结尾反转重读全篇”。不要空话，不要编造候选里没有的信息。
+3. 只输出 JSON：{"picks": [{"id": "...", "score": 0, "reason": "..."}]}`;
+
+// 访客在设置页填过口味就用访客的，否则用仓库主人的（每日数据里带着）
+function profileFor(m) {
+  let t = null;
+  try { t = JSON.parse(localStorage.getItem("radar-taste") || "null"); } catch {}
+  const x = t && t[m];
+  const filled = x && ["seeds", "wish", "tags", "creators"].some(k => (x[k] || []).some(v => (v.title ?? v) !== ""));
+  if (!filled) return report.profile?.[m] || "（暂无）";
+  const L = (x.seeds || []).filter(s => s.title).map(s => `- 喜欢《${s.title}》：${s.why || ""}`)
+    .concat((x.dislikes || []).filter(s => s.title).map(s => `- 不喜欢《${s.title}》：${s.why || ""}`));
+  if (x.wish?.length) L.push(`- 想看/想读/想玩（还没看，说明口味方向）：${x.wish.join("、")}`);
+  for (const [k, label] of [["tags", "喜欢的类型"], ["creators", "关注的作者/导演/开发商"], ["regions", "常看地区"], ["platforms", "平台"]])
+    if (x[k]?.length) L.push(`- ${label}：${x[k].join("、")}`);
+  return L.join("\n");
+}
+
+function feedbackFor(m) {
+  const fb = Object.values(store.get()).filter(v => v.media === m);
+  const liked = fb.filter(v => v.vote === "like").map(v => v.title).slice(-10);
+  const disliked = fb.filter(v => v.vote !== "like").map(v => v.title).slice(-10);
+  return [...liked.map(t => `- 感兴趣：${t}`), ...disliked.map(t => `- 不感兴趣：${t}`)].join("\n") || "（暂无）";
+}
+
+const compact = c => ({ id: c.id, title: c.title, tags: (c.tags || []).slice(0, 5), creators: (c.creators || []).slice(0, 3),
+  rating: c.rating ?? null, signal: c.signal, note: c.signal_note, summary: (c.summary || "").slice(0, 80) });
+
+async function callLLM(cfg, prompt) {
+  const body = { model: cfg.model, temperature: 0.3, messages: [{ role: "user", content: prompt }] };
+  const post = b => fetch(cfg.base.replace(/\/+$/, "") + "/chat/completions", {
+    method: "POST", headers: { "Content-Type": "application/json", Authorization: `Bearer ${cfg.key}` }, body: JSON.stringify(b) });
+  let r;
+  try {
+    r = await post({ ...body, response_format: { type: "json_object" } });
+    if (r.status === 400) r = await post(body);  // 有的接口不支持 response_format
+  } catch (e) {
+    throw new Error("连不上这家接口：可能它不允许网页直接调用，或者接口地址写错了。");
+  }
+  if (r.status === 401 || r.status === 403) throw new Error("key 不对或没有权限，检查一下 key 和服务商是否对应。");
+  if (r.status === 402) throw new Error("这个 key 的余额不足。");
+  if (r.status === 404) throw new Error("接口地址或模型名不对。");
+  if (!r.ok) throw new Error(`接口返回错误 ${r.status}：${(await r.text()).slice(0, 120)}`);
+  const text = (await r.json()).choices[0].message.content;
+  return JSON.parse(text.slice(text.indexOf("{"), text.lastIndexOf("}") + 1)).picks || [];
+}
+
+function pick(cands, scored, limit) {
+  const byId = Object.fromEntries(scored.map(p => [p.id, p]));
+  const picked = cands.map(c => ({ ...c, score: +(byId[c.id]?.score || 0), reason: byId[c.id]?.reason || "" }))
+    .filter(c => c.score >= 60 && c.reason).sort((a, b) => b.score - a.score);
+  const out = [], per = {};
+  for (const c of picked) {
+    if ((per[c.signal] || 0) >= Math.max(2, Math.floor(limit / 2))) continue;
+    per[c.signal] = (per[c.signal] || 0) + 1;
+    out.push(c);
+    if (out.length >= limit) break;
+  }
+  return out;
+}
+
+$("aiRun").onclick = async () => {
+  saveLLM();
+  const cfg = { base: $("aiBase").value.trim(), model: $("aiModel").value.trim(), key: sessionKey };
+  if (!cfg.key || !cfg.base || !cfg.model) { $("aiSet").open = true; return aiStatus("先在下面填好服务商、模型和 key。", true); }
+  const cands = report.candidates || {};
+  const todo = Object.keys(MEDIA).filter(m => cands[m]?.length);
+  if (!report.candidates) return aiStatus("这一天的数据没有存候选，换一天（2026-12-09 以后）再试。", true);
+  if (!todo.length) return aiStatus("这一天没有候选可挑。", true);
+  $("aiRun").disabled = true;
+  const items = [];
+  try {
+    for (const m of todo) {
+      aiStatus(`正在让 ${cfg.model} 挑${MEDIA[m]}（${cands[m].length} 条候选）…`);
+      const prompt = PROMPT(MEDIA[m], profileFor(m), feedbackFor(m), JSON.stringify(cands[m].map(compact)));
+      items.push(...pick(cands[m], await callLLM(cfg, prompt), report.limits?.[m] || 5));
+    }
+    ai = { model: cfg.model, items };
+    try { localStorage.setItem("radar-ai-" + report.date, JSON.stringify(ai)); } catch {}
+    aiStatus(items.length ? "挑好了。" : "看了一遍，今天没有值得推的。");
+    render();
+  } catch (e) {
+    aiStatus(e.message, true);
+  } finally {
+    $("aiRun").disabled = false;
+  }
+};
+$("aiBack").onclick = () => { ai = null; aiStatus(""); render(); };
 
 (async () => {
   let dates = [];
