@@ -1,10 +1,10 @@
 {
- "date": "2026-12-08",
- "generated_at": "2026-12-08T10:53:46+00:00",
+ "date": "2026-12-09",
+ "generated_at": "2026-12-09T02:26:25+00:00",
  "stats": {
   "books": {
-   "fetched": 0,
-   "candidates": 0,
+   "fetched": 16,
+   "candidates": 12,
    "picked": 0,
    "engine": "rule"
   },
@@ -15,8 +15,8 @@
    "engine": "rule"
   },
   "games": {
-   "fetched": 32,
-   "candidates": 31,
+   "fetched": 30,
+   "candidates": 29,
    "picked": 0,
    "engine": "rule"
   }
