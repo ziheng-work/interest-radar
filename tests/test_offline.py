@@ -61,6 +61,10 @@ FAKE = {
     "search/movie:迷宫饭": {"results": []},
     "volumes:inauthor:\"严歌苓\"": {"items": [{"id": "b1", "volumeInfo": {"title": "严歌苓新长篇", "authors": ["严歌苓"],
                                                                          "publishedDate": "2026-08", "categories": ["Fiction"]}}]},
+    "ol:严歌苓": [{"key": "/works/OL1W", "title": "严歌苓新长篇", "author_name": ["严歌苓"], "first_publish_year": 2026},
+                {"key": "/works/OL2W", "title": "扶桑", "author_name": ["严歌苓"], "first_publish_year": 1996}],
+    "ol:饮食男女": [{"key": "/works/OL3W", "title": "饮食男女 Calendar", "first_publish_year": 2020},
+                 {"key": "/works/OL4W", "title": "饮食男女", "author_name": ["某出版社"], "first_publish_year": 1997}],
 }
 
 
@@ -79,16 +83,24 @@ def fake_get_json(url, params=None, headers=None, retries=2):
         return FAKE.get(key, {"results": []})
     if "googleapis" in url:
         return FAKE.get(f"volumes:{p['q']}", {"items": []})
+    if "openlibrary" in url:
+        key = p.get("author") or p.get("title") or p.get("q")
+        return {"docs": FAKE.get(f"ol:{key}", [])}
     return None
 
 
-def main():
+def run(books_key):
     tmp = tempfile.mkdtemp()
     shutil.copytree(build.ROOT, os.path.join(tmp, "repo"), ignore=shutil.ignore_patterns(".git", "data"))
     root = os.path.join(tmp, "repo")
     os.environ["TMDB_API_KEY"] = "test"
     os.environ.pop("LLM_API_KEY", None)
+    if books_key:
+        os.environ["GOOGLE_BOOKS_KEY"] = "test"
+    else:
+        os.environ.pop("GOOGLE_BOOKS_KEY", None)
     with mock.patch.object(sources, "get_json", fake_get_json), \
+            mock.patch.object(sources.time, "sleep", lambda s: None), \
             mock.patch.object(build, "ROOT", root), \
             mock.patch.object(build, "DATA", os.path.join(root, "docs", "data")):
         build.main()
@@ -109,8 +121,18 @@ def main():
     assert "是枝裕和新片" in titles, "关注导演的新片应推"
     assert "严歌苓新长篇" in titles, "关注作者的新书应推"
     assert all(c["reason"] for c in report["items"])
-    print("全部通过 ✔")
+    if not books_key:
+        assert "扶桑" not in titles, "老书不该当作者新作推"
+        assert "饮食男女 Calendar" not in titles, "同名日历、攻略不算原著"
     shutil.rmtree(tmp)
+
+
+def main():
+    print("— 书走 Open Library（没有 GOOGLE_BOOKS_KEY）")
+    run(books_key=False)
+    print("— 书走 Google Books（有 GOOGLE_BOOKS_KEY）")
+    run(books_key=True)
+    print("全部通过 ✔")
 
 
 if __name__ == "__main__":

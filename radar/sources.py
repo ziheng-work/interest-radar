@@ -1,4 +1,4 @@
-"""三个数据源：TMDB（电影）、Steam（游戏）、Google Books（书）。
+"""三个数据源：TMDB（电影）、Steam（游戏）、书（有 GOOGLE_BOOKS_KEY 用 Google Books，没有就用免 key 的 Open Library）。
 
 每个函数返回统一格式的候选列表：
 {id, media, title, original_title, date, creators, tags, rating, rating_count,
@@ -8,8 +8,10 @@ signal 是“为什么今天会出现在雷达上”：
   新作 / 即将上映 / 打折 / 改编 / 作者新作 / 冷门佳作
 """
 import datetime as dt
+import html
 import os
 import re
+import time
 
 from .http import get_json
 
@@ -257,7 +259,7 @@ def _gb(q, **extra):
     return (get_json(GBOOKS, params) or {}).get("items", [])
 
 
-def fetch_books(taste, cross_seeds):
+def _fetch_books_gb(taste, cross_seeds):
     cfg = taste.get("books", {})
     since = _days_ago(365)
     out = []
@@ -276,3 +278,64 @@ def fetch_books(taste, cross_seeds):
                 out.append(_book(v, "改编", f"和{seed['media_cn']}《{seed['title']}》同名的书"))
                 break
     return out
+
+
+# ---------------------------------------------------------------- 书 · Open Library（免 key）
+# Google Books 不带 key 时匿名额度经常用光（HTTP 429），一条都拉不到；
+# Open Library 不需要 key。缺点是中文新书收录少，作者新作常常查不到。
+OPENLIB = "https://openlibrary.org/search.json"
+OL_FIELDS = "key,title,subtitle,author_name,first_publish_year,subject,ratings_average,ratings_count,cover_i"
+OL_TAG = {"小说": "Fiction", "华语文学": "Chinese fiction", "历史": "Historical fiction"}  # 中文类型 → Open Library 主题
+OL_JUNK = re.compile(r"guide|calendar|walkthrough|攻略|日历", re.I)  # 同名的攻略书、日历不算原著
+
+
+def _ol(**params):
+    time.sleep(0.4)  # Open Library 要求客气点，别连发
+    params = {"fields": OL_FIELDS, "limit": 20, **params}
+    return (get_json(OPENLIB, params) or {}).get("docs", [])
+
+
+def _ol_book(d, signal, note="", tags=()):
+    year = d.get("first_publish_year")
+    return _cand(
+        id=f"books:ol:{d.get('key', '').rsplit('/', 1)[-1]}", media="books", title=html.unescape(d.get("title", "")),
+        original_title=d.get("subtitle", ""), date=str(year or ""),
+        creators=d.get("author_name", [])[:3], tags=list(tags) + d.get("subject", [])[:5],
+        rating=d.get("ratings_average"), rating_count=d.get("ratings_count"),
+        url=f"https://openlibrary.org{d['key']}" if d.get("key") else "",
+        image=f"https://covers.openlibrary.org/b/id/{d['cover_i']}-M.jpg" if d.get("cover_i") else "",
+        signal=signal, signal_note=note,
+    )
+
+
+def _fetch_books_ol(taste, cross_seeds):
+    cfg = taste.get("books", {})
+    since_year = int(_days_ago(365)[:4])
+    out = []
+
+    def recent(d):  # 有些条目年份是错的（9183、佛历 2544），超过明年的不信
+        return since_year <= (d.get("first_publish_year") or 0) <= TODAY.year + 1
+
+    for name in cfg.get("creators", []):
+        for d in _ol(author=name, sort="new"):
+            if recent(d):
+                out.append(_ol_book(d, "作者新作", f"{name} 的新书", tags=[]))
+    for tag in cfg.get("tags", []):
+        subject = OL_TAG.get(tag, tag)
+        for d in _ol(q=f'subject:"{subject}" language:chi', sort="new"):  # 只要中文书
+            if recent(d):
+                out.append(_ol_book(d, "新作", f"「{tag}」新书", tags=[tag]))
+    # 你喜欢的电影和游戏有没有原著 / 小说版
+    for seed in cross_seeds:
+        for d in _ol(title=seed["title"]):
+            if _title_match(seed["title"], d.get("title", "")) and not OL_JUNK.search(d.get("title", "")):
+                out.append(_ol_book(d, "改编", f"和{seed['media_cn']}《{seed['title']}》同名的书"))
+                break
+    return out
+
+
+def fetch_books(taste, cross_seeds):
+    if os.environ.get("GOOGLE_BOOKS_KEY"):
+        return _fetch_books_gb(taste, cross_seeds)
+    print("[书] 没有 GOOGLE_BOOKS_KEY，改用 Open Library")
+    return _fetch_books_ol(taste, cross_seeds)
