@@ -234,13 +234,14 @@ $("aiProv").innerHTML = Object.entries(PROVIDERS).map(([k, [name]]) => `<option 
   $("aiModel").value = s.model ?? PROVIDERS[$("aiProv").value][2];
   $("aiKey").value = s.key || "";
   sessionKey = s.key || "";
-  $("aiRemember").checked = !s.prov || !!s.key;
+  $("aiRemember").checked = s.remember ?? true;
 })();
 $("aiProv").onchange = () => { const [, b, m] = PROVIDERS[$("aiProv").value]; $("aiBase").value = b; $("aiModel").value = m; saveLLM(); };
 const saveLLM = () => {
-  const v = { prov: $("aiProv").value, base: $("aiBase").value.trim(), model: $("aiModel").value.trim(), key: $("aiKey").value.trim() };
+  const remember = $("aiRemember").checked;
+  const v = { prov: $("aiProv").value, base: $("aiBase").value.trim(), model: $("aiModel").value.trim(), key: $("aiKey").value.trim(), remember };
   sessionKey = v.key;
-  llmStore.set($("aiRemember").checked ? v : { ...v, key: "" });
+  llmStore.set(remember ? v : { ...v, key: "" });
 };
 ["aiBase", "aiModel", "aiKey"].forEach(id => $(id).addEventListener("input", saveLLM));
 $("aiRemember").onchange = saveLLM;
