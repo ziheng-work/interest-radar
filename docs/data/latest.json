@@ -1,6 +1,6 @@
 {
- "date": "2026-12-11",
- "generated_at": "2026-12-11T14:57:09+00:00",
+ "date": "2026-12-12",
+ "generated_at": "2026-12-12T14:44:02+00:00",
  "stats": {
   "books": {
    "fetched": 16,
@@ -340,7 +340,7 @@
      "竞速"
     ],
     "rating": null,
-    "rating_count": 245000,
+    "rating_count": 245384,
     "price": {
      "final": 74.5,
      "original": 149.0,
@@ -354,6 +354,151 @@
     "id": "games:steam:3240220",
     "media": "games",
     "title": "Grand Theft Auto V 增强版",
+    "score": 0,
+    "reason": ""
+   },
+   {
+    "original_title": "",
+    "date": "2019 年 2 月 5 日",
+    "creators": [
+     "System Era Softworks"
+    ],
+    "tags": [
+     "冒险",
+     "独立"
+    ],
+    "rating": null,
+    "rating_count": 119843,
+    "price": {
+     "final": 10.8,
+     "original": 108.0,
+     "discount": 90
+    },
+    "url": "https://store.steampowered.com/app/361420/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/1c44099d86c824a6fd1098a4215097878d68664e/header.jpg?t=1796940557",
+    "signal": "打折",
+    "signal_note": "-90%",
+    "summary": "以独特的触觉方式与陌生的新世界交互，将环境当成自己手中的粘土一样进行塑造。在独自一人，或与好友一起解开宇宙奥秘的同时，建造基地、掌控资源管理、实现生产线自动化等。",
+    "id": "games:steam:361420",
+    "media": "games",
+    "title": "ASTRONEER",
+    "score": 0,
+    "reason": ""
+   },
+   {
+    "original_title": "",
+    "date": "2025 年 9 月 4 日",
+    "creators": [
+     "Team Cherry"
+    ],
+    "tags": [
+     "动作",
+     "冒险",
+     "独立"
+    ],
+    "rating": null,
+    "rating_count": 407485,
+    "price": {
+     "final": 57.0,
+     "original": 76.0,
+     "discount": 25
+    },
+    "url": "https://store.steampowered.com/app/1030300/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/825cc71ed73a41c2c172be2ed8c4d970838a4720/header.jpg?t=1797001238",
+    "signal": "打折",
+    "signal_note": "-25%",
+    "summary": "探索《空洞骑士：丝之歌》中庞大的诅咒王国！在这个由丝线与歌声统治的地下世界中，攀登顶峰的旅途，亦是探索、战斗与生存的考验。",
+    "id": "games:steam:1030300",
+    "media": "games",
+    "title": "Hollow Knight: Silksong",
+    "score": 0,
+    "reason": ""
+   },
+   {
+    "original_title": "",
+    "date": "2026 年 8 月 4 日",
+    "creators": [
+     "House House"
+    ],
+    "tags": [
+     "冒险"
+    ],
+    "rating": null,
+    "rating_count": 57266,
+    "price": {
+     "final": 58.5,
+     "original": 78.0,
+     "discount": 25
+    },
+    "url": "https://store.steampowered.com/app/1478500/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1478500/62eeee1507dbac905e128a62f2ce690550238db0/header.jpg?t=1785911674",
+    "signal": "打折",
+    "signal_note": "-25%",
+    "summary": "与好友相伴，在这个广阔世界中闲逛、迷路。《Untitled Goose Game》主创团队带来的在线合作“边走边聊”游戏。",
+    "id": "games:steam:1478500",
+    "media": "games",
+    "title": "Big Walk",
+    "score": 0,
+    "reason": ""
+   },
+   {
+    "original_title": "",
+    "date": "2022 年 10 月 25 日",
+    "creators": [
+     "TaleWorlds Entertainment"
+    ],
+    "tags": [
+     "动作",
+     "独立",
+     "角色扮演",
+     "模拟",
+     "策略"
+    ],
+    "rating": null,
+    "rating_count": 234745,
+    "price": {
+     "final": 99.2,
+     "original": 248.0,
+     "discount": 60
+    },
+    "url": "https://store.steampowered.com/app/261550/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/261550/header.jpg?t=1797001968",
+    "signal": "打折",
+    "signal_note": "-60%",
+    "summary": "一个策略/动作类角色扮演游戏。创建一个角色，投身中世纪战场，从事外交、锻造、贸易和征服新的土地。集结你的军团奔赴战场，在大规模实时战斗中体验深奥但又直观的基于技能的战斗系统，与你忠诚的战士们并肩作战、取得胜利。",
+    "id": "games:steam:261550",
+    "media": "games",
+    "title": "Mount & Blade II: Bannerlord",
+    "score": 0,
+    "reason": ""
+   },
+   {
+    "original_title": "",
+    "date": "2013 年 11 月 8 日",
+    "creators": [
+     "The Indie Stone"
+    ],
+    "tags": [
+     "独立",
+     "角色扮演",
+     "模拟",
+     "抢先体验"
+    ],
+    "rating": null,
+    "rating_count": 382554,
+    "price": {
+     "final": 55.8,
+     "original": 93.0,
+     "discount": 40
+    },
+    "url": "https://store.steampowered.com/app/108600/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg?t=1794338497",
+    "signal": "打折",
+    "signal_note": "-40%",
+    "summary": "Project Zomboid is the ultimate in zombie survival. Alone or in MP: you loot, build, craft, fight, farm and fish in a struggle to survive. A hardcore RPG skills",
+    "id": "games:steam:108600",
+    "media": "games",
+    "title": "Project Zomboid",
     "score": 0,
     "reason": ""
    },
@@ -377,178 +522,6 @@
     "id": "games:steam:129576",
     "media": "games",
     "title": "Dying Light 2: Reloaded Edition",
-    "score": 0,
-    "reason": ""
-   },
-   {
-    "original_title": "",
-    "date": "2026 年 10 月 1 日",
-    "creators": [
-     "Bandai Namco Aces Inc."
-    ],
-    "tags": [
-     "动作"
-    ],
-    "rating": null,
-    "rating_count": 25534,
-    "price": {
-     "final": 208.6,
-     "original": 298.0,
-     "discount": 30
-    },
-    "url": "https://store.steampowered.com/app/2288340/",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/eafc0bd06e9872144cfe3ec344ee697c24532775/header_alt_assets_0.jpg?t=1796699261",
-    "signal": "打折",
-    "signal_note": "-30%",
-    "summary": "享受在空中自由自在翱翔的爽快感，依据自身判断将敌人接二连三击坠破的快感，打破艰难局面化成为英雄成就感的戏剧性飞行射击游戏。最高峰的天空‧大自然‧都市画面以及强大带入感的剧场表现，让玩家体验真正的王牌驾驶员故事。",
-    "id": "games:steam:2288340",
-    "media": "games",
-    "title": "空战奇兵8 希孚之翼 (ACE COMBAT 8: WINGS OF THEVE)",
-    "score": 0,
-    "reason": ""
-   },
-   {
-    "original_title": "",
-    "date": "2022 年 10 月 25 日",
-    "creators": [
-     "TaleWorlds Entertainment"
-    ],
-    "tags": [
-     "动作",
-     "独立",
-     "角色扮演",
-     "模拟",
-     "策略"
-    ],
-    "rating": null,
-    "rating_count": 234686,
-    "price": {
-     "final": 99.2,
-     "original": 248.0,
-     "discount": 60
-    },
-    "url": "https://store.steampowered.com/app/261550/",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/261550/header.jpg?t=1764252300",
-    "signal": "打折",
-    "signal_note": "-60%",
-    "summary": "一个策略/动作类角色扮演游戏。创建一个角色，投身中世纪战场，从事外交、锻造、贸易和征服新的土地。集结你的军团奔赴战场，在大规模实时战斗中体验深奥但又直观的基于技能的战斗系统，与你忠诚的战士们并肩作战、取得胜利。",
-    "id": "games:steam:261550",
-    "media": "games",
-    "title": "Mount & Blade II: Bannerlord",
-    "score": 0,
-    "reason": ""
-   },
-   {
-    "original_title": "",
-    "date": "2025 年 9 月 4 日",
-    "creators": [
-     "Team Cherry"
-    ],
-    "tags": [
-     "动作",
-     "冒险",
-     "独立"
-    ],
-    "rating": null,
-    "rating_count": 405165,
-    "price": {
-     "final": 57.0,
-     "original": 76.0,
-     "discount": 25
-    },
-    "url": "https://store.steampowered.com/app/1030300/",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/7983574d464e6559ac7e24275727f73a8bcca1f3/header.jpg?t=1776125736",
-    "signal": "打折",
-    "signal_note": "-25%",
-    "summary": "探索《空洞骑士：丝之歌》中庞大的诅咒王国！在这个由丝线与歌声统治的地下世界中，攀登顶峰的旅途，亦是探索、战斗与生存的考验。",
-    "id": "games:steam:1030300",
-    "media": "games",
-    "title": "Hollow Knight: Silksong",
-    "score": 0,
-    "reason": ""
-   },
-   {
-    "original_title": "",
-    "date": "2026 年 8 月 4 日",
-    "creators": [
-     "House House"
-    ],
-    "tags": [
-     "冒险"
-    ],
-    "rating": null,
-    "rating_count": 56398,
-    "price": {
-     "final": 58.5,
-     "original": 78.0,
-     "discount": 25
-    },
-    "url": "https://store.steampowered.com/app/1478500/",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1478500/62eeee1507dbac905e128a62f2ce690550238db0/header.jpg?t=1785911674",
-    "signal": "打折",
-    "signal_note": "-25%",
-    "summary": "与好友相伴，在这个广阔世界中闲逛、迷路。《Untitled Goose Game》主创团队带来的在线合作“边走边聊”游戏。",
-    "id": "games:steam:1478500",
-    "media": "games",
-    "title": "Big Walk",
-    "score": 0,
-    "reason": ""
-   },
-   {
-    "original_title": "",
-    "date": "2019 年 2 月 5 日",
-    "creators": [
-     "System Era Softworks"
-    ],
-    "tags": [
-     "冒险",
-     "独立"
-    ],
-    "rating": null,
-    "rating_count": 119774,
-    "price": {
-     "final": 10.8,
-     "original": 108.0,
-     "discount": 90
-    },
-    "url": "https://store.steampowered.com/app/361420/",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/1c44099d86c824a6fd1098a4215097878d68664e/header.jpg?t=1796940557",
-    "signal": "打折",
-    "signal_note": "-90%",
-    "summary": "以独特的触觉方式与陌生的新世界交互，将环境当成自己手中的粘土一样进行塑造。在独自一人，或与好友一起解开宇宙奥秘的同时，建造基地、掌控资源管理、实现生产线自动化等。",
-    "id": "games:steam:361420",
-    "media": "games",
-    "title": "ASTRONEER",
-    "score": 0,
-    "reason": ""
-   },
-   {
-    "original_title": "",
-    "date": "2013 年 11 月 8 日",
-    "creators": [
-     "The Indie Stone"
-    ],
-    "tags": [
-     "独立",
-     "角色扮演",
-     "模拟",
-     "抢先体验"
-    ],
-    "rating": null,
-    "rating_count": 382412,
-    "price": {
-     "final": 55.8,
-     "original": 93.0,
-     "discount": 40
-    },
-    "url": "https://store.steampowered.com/app/108600/",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg?t=1794338497",
-    "signal": "打折",
-    "signal_note": "-40%",
-    "summary": "Project Zomboid is the ultimate in zombie survival. Alone or in MP: you loot, build, craft, fight, farm and fish in a struggle to survive. A hardcore RPG skills",
-    "id": "games:steam:108600",
-    "media": "games",
-    "title": "Project Zomboid",
     "score": 0,
     "reason": ""
    },
@@ -582,6 +555,36 @@
    },
    {
     "original_title": "",
+    "date": "2026 年 8 月 20 日",
+    "creators": [
+     "Dazed Games"
+    ],
+    "tags": [
+     "动作",
+     "休闲",
+     "独立",
+     "模拟"
+    ],
+    "rating": null,
+    "rating_count": 102386,
+    "price": {
+     "final": 20.46,
+     "original": 33.0,
+     "discount": 38
+    },
+    "url": "https://store.steampowered.com/app/4001890/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4001890/45c4ddff4901e32c4b8b643e1b97d0d01898d299/header.jpg?t=1792508550",
+    "signal": "打折",
+    "signal_note": "-38%",
+    "summary": "《How to Fish》（渔力全开）是一款物力交互的钓鱼模拟游戏，支持 1 至 4 名玩家。喝着酒，驾着船，你突然撞上了一座小岛。为了能安全回家，你必须学会​​钓鱼。",
+    "id": "games:steam:4001890",
+    "media": "games",
+    "title": "渔力全开",
+    "score": 0,
+    "reason": ""
+   },
+   {
+    "original_title": "",
     "date": "2026 年 2 月 26 日",
     "creators": [
      "CAPCOM Co., Ltd."
@@ -591,7 +594,7 @@
      "冒险"
     ],
     "rating": null,
-    "rating_count": 120300,
+    "rating_count": 120409,
     "price": {
      "final": 198.36,
      "original": 348.0,
@@ -610,101 +613,151 @@
    },
    {
     "original_title": "",
-    "date": "2026 年 12 月 11 日",
+    "date": "2026 年 12 月 12 日",
     "creators": [
-     "Weird jobs"
+     "OOM Games"
+    ],
+    "tags": [
+     "休闲"
+    ],
+    "rating": null,
+    "rating_count": null,
+    "price": {
+     "final": 13.3,
+     "original": 19.0,
+     "discount": 30
+    },
+    "url": "https://store.steampowered.com/app/5456880/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5456880/54d09015ffa7ccda924a3b5cffadd073ec2d493f/header.jpg?t=1797082820",
+    "signal": "新作",
+    "signal_note": "-30%",
+    "summary": "公司严禁公款报销割草机，那就一脚踢爆足球把整颗荒星犁成商业球场！120°磁吸爆射、5种特技足球、野生球门肉鸽抽卡、机器人外包加上可驾驶氮气足球舱——单人解压开荒，或拉上好友在线合作，踢出你的百万脚传奇！",
+    "id": "games:steam:5456880",
+    "media": "games",
+    "title": "One Million Shots",
+    "score": 0,
+    "reason": ""
+   },
+   {
+    "original_title": "",
+    "date": "2026 年 12 月 12 日",
+    "creators": [
+     "GameTimeStudios"
+    ],
+    "tags": [
+     "休闲",
+     "独立",
+     "模拟"
+    ],
+    "rating": null,
+    "rating_count": null,
+    "price": {
+     "final": 10.0,
+     "original": 10.0,
+     "discount": 0
+    },
+    "url": "https://store.steampowered.com/app/5113360/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5113360/50c7b61b5d3a97de34b7f160bacc8cf8998014e4/header.jpg?t=1797080697",
+    "signal": "新作",
+    "signal_note": "",
+    "summary": "独自经营一家街坊书店兼咖啡馆，或与最多三位好友在线合作。补货上架、收银、制作饮品，还能骑自行车送书。选择普通模拟，或开启夜班生涯。",
+    "id": "games:steam:5113360",
+    "media": "games",
+    "title": "Bookish Buddies: Bookstore Simulator",
+    "score": 0,
+    "reason": ""
+   },
+   {
+    "original_title": "",
+    "date": "2026 年 12 月 12 日",
+    "creators": [
+     "Inner Realm Studios"
+    ],
+    "tags": [
+     "休闲",
+     "独立",
+     "模拟"
+    ],
+    "rating": null,
+    "rating_count": null,
+    "price": {
+     "final": 17.6,
+     "original": 22.0,
+     "discount": 20
+    },
+    "url": "https://store.steampowered.com/app/3928950/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3928950/41db3f2b82d500ca5ad1ea4c471bed8ba0bc8bca/header.jpg?t=1797077055",
+    "signal": "新作",
+    "signal_note": "-20%",
+    "summary": "1,000,000 rubber ducks have been dumped deep in a mountain forest. Alone. Scared. Squeaky. Ship every last duck downstream for cash. Start with your bare hands ",
+    "id": "games:steam:3928950",
+    "media": "games",
+    "title": "Duckload",
+    "score": 0,
+    "reason": ""
+   },
+   {
+    "original_title": "",
+    "date": "2026 年 12 月 12 日",
+    "creators": [
+     "Bhelpuri Boyz"
+    ],
+    "tags": [
+     "休闲"
+    ],
+    "rating": null,
+    "rating_count": null,
+    "price": {
+     "final": 18.7,
+     "original": 22.0,
+     "discount": 15
+    },
+    "url": "https://store.steampowered.com/app/5258170/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258170/37e92103d75ec0104804674b44d00d8ad7d9b622/header.jpg?t=1797076538",
+    "signal": "新作",
+    "signal_note": "-15%",
+    "summary": "A hilarious cozy first-person tidying game for movie lovers! Hand crafted movie posters parodying real movies. No Generative AI! Plus, a level editor to create ",
+    "id": "games:steam:5258170",
+    "media": "games",
+    "title": "Cinephile: Tidy Up The Movie Store",
+    "score": 0,
+    "reason": ""
+   },
+   {
+    "original_title": "",
+    "date": "2026 年 12 月 12 日",
+    "creators": [
+     "Raptisoft"
+    ],
+    "tags": [
+     "休闲"
+    ],
+    "rating": null,
+    "rating_count": null,
+    "price": {
+     "final": 35.1,
+     "original": 54.0,
+     "discount": 35
+    },
+    "url": "https://store.steampowered.com/app/4157840/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4157840/d0586aec91caedb64ae8eab97a4c82d2e734fbcb/header.jpg?t=1797076468",
+    "signal": "新作",
+    "signal_note": "-35%",
+    "summary": "Slide and match colorful chuzzles, put three together, and watch them sneeze, shiver and explode with delight! But watch out for locks and other dangers as you ",
+    "id": "games:steam:4157840",
+    "media": "games",
+    "title": "Chuzzle 2",
+    "score": 0,
+    "reason": ""
+   },
+   {
+    "original_title": "",
+    "date": "2026 年 12 月 12 日",
+    "creators": [
+     "Neyik Nederik"
     ],
     "tags": [
      "动作",
-     "冒险",
-     "休闲",
-     "独立",
-     "模拟",
-     "策略"
-    ],
-    "rating": null,
-    "rating_count": null,
-    "price": {
-     "final": 28.0,
-     "original": 35.0,
-     "discount": 20
-    },
-    "url": "https://store.steampowered.com/app/5565330/",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5565330/7a5efe67ed7f929ef87819341ac62d6a084d3e78/header.jpg?t=1796997658",
-    "signal": "新作",
-    "signal_note": "-20%",
-    "summary": "带上花园水管和机器猫，给太阳来次大扫除！独自开工或与好友联机，把熔岩浇成能走的路，粉碎小行星赚钱，再铺起供水管网。一到晚上十一点，熔岩里的家伙就爬出来，盯上你的水管。",
-    "id": "games:steam:5565330",
-    "media": "games",
-    "title": "Sun is Lava",
-    "score": 0,
-    "reason": ""
-   },
-   {
-    "original_title": "",
-    "date": "2026 年 12 月 11 日",
-    "creators": [
-     "Cheltenham Interactive LTD"
-    ],
-    "tags": [
-     "休闲",
-     "独立",
-     "模拟"
-    ],
-    "rating": null,
-    "rating_count": null,
-    "price": {
-     "final": 31.5,
-     "original": 35.0,
-     "discount": 10
-    },
-    "url": "https://store.steampowered.com/app/5076320/",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5076320/997394f6437e481421fe09954659b90a4a41ff82/header.jpg?t=1796997413",
-    "signal": "新作",
-    "signal_note": "-10%",
-    "summary": "Take on carpet cleaning contracts across nine locations in this first-person simulator. Shift furniture, treat stains and pull a clean stripe through the grime.",
-    "id": "games:steam:5076320",
-    "media": "games",
-    "title": "Carpet Daddy",
-    "score": 0,
-    "reason": ""
-   },
-   {
-    "original_title": "",
-    "date": "2026 年 12 月 11 日",
-    "creators": [
-     "Crump"
-    ],
-    "tags": [
-     "休闲",
-     "模拟"
-    ],
-    "rating": null,
-    "rating_count": null,
-    "price": {
-     "final": 19.8,
-     "original": 22.0,
-     "discount": 10
-    },
-    "url": "https://store.steampowered.com/app/5511620/",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5511620/1380ff7580f7e996c8ff93936ae482e00a995706/header.jpg?t=1796997249",
-    "signal": "新作",
-    "signal_note": "-10%",
-    "summary": "Tidy up after the curse in various rooms of your new cottage! Every night around the witching hour, everything on your cellar shelves gets flung off in a jumble",
-    "id": "games:steam:5511620",
-    "media": "games",
-    "title": "Once Upon a Shelf",
-    "score": 0,
-    "reason": ""
-   },
-   {
-    "original_title": "",
-    "date": "2026 年 12 月 11 日",
-    "creators": [
-     "Stenli Games"
-    ],
-    "tags": [
-     "独立",
      "策略",
      "免费开玩"
     ],
@@ -715,282 +768,82 @@
      "original": 0.0,
      "discount": 0
     },
-    "url": "https://store.steampowered.com/app/5583980/",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5583980/9a46b83e8d83724bc3c2323c25333c9cd3e56e87/header.jpg?t=1796996527",
+    "url": "https://store.steampowered.com/app/4832340/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4832340/b2a35da0159dcd437e20dd281322a59b4a9c756f/header.jpg?t=1797073839",
     "signal": "新作",
     "signal_note": "",
-    "summary": "Six Kingdoms: Eternal War is a fantasy card battler about six races at war: humans, undead, elves, dwarves, demons and elementals. Build your deck and lead your",
-    "id": "games:steam:5583980",
+    "summary": "Win your opponent's cards in a tense card battle of planets, then turn those same planets into weapons in a real-time space fight. Orbit planets around your sta",
+    "id": "games:steam:4832340",
     "media": "games",
-    "title": "Six Kingdoms: Eternal War",
+    "title": "Batur",
     "score": 0,
     "reason": ""
    },
    {
     "original_title": "",
-    "date": "2026 年 12 月 11 日",
+    "date": "2026 年 12 月 12 日",
     "creators": [
-     "HighRavel"
+     "One Family Army"
     ],
     "tags": [
+     "休闲",
+     "策略"
+    ],
+    "rating": null,
+    "rating_count": null,
+    "price": {
+     "final": 27.6,
+     "original": 46.0,
+     "discount": 40
+    },
+    "url": "https://store.steampowered.com/app/2971390/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2971390/header.jpg?t=1797073232",
+    "signal": "新作",
+    "signal_note": "-40%",
+    "summary": "Roll Five is a thrilling dice-based roguelike. Explore a medieval fantasy map packed with deadly dangers, compose overpowered dice figures, and use your absurd ",
+    "id": "games:steam:2971390",
+    "media": "games",
+    "title": "Roll Five",
+    "score": 0,
+    "reason": ""
+   },
+   {
+    "original_title": "",
+    "date": "2026 年 12 月 12 日",
+    "creators": [
+     "KNM Game Studio"
+    ],
+    "tags": [
+     "动作",
      "冒险",
-     "独立"
-    ],
-    "rating": null,
-    "rating_count": null,
-    "price": {
-     "final": 22.5,
-     "original": 25.0,
-     "discount": 10
-    },
-    "url": "https://store.steampowered.com/app/5178440/",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5178440/ae9a412c045d3eafe36a5907cc666d4e4a0ae9b8/header.jpg?t=1796996041",
-    "signal": "新作",
-    "signal_note": "-10%",
-    "summary": "《Tragedy : The Call Of The Estate》是一款以19世纪末宅邸为背景的心理恐怖游戏。",
-    "id": "games:steam:5178440",
-    "media": "games",
-    "title": "Tragedy : The Call of the Estate",
-    "score": 0,
-    "reason": ""
-   },
-   {
-    "original_title": "",
-    "date": "2026 年 12 月 11 日",
-    "creators": [
-     "Ximossi"
-    ],
-    "tags": [
      "休闲",
      "独立",
-     "模拟",
-     "策略"
-    ],
-    "rating": null,
-    "rating_count": null,
-    "price": {
-     "final": 15.2,
-     "original": 19.0,
-     "discount": 20
-    },
-    "url": "https://store.steampowered.com/app/4606410/",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4606410/b906938fb3426eac09e2a4a06a84a42f2f951ef4/header.jpg?t=1796996570",
-    "signal": "新作",
-    "signal_note": "-20%",
-    "summary": "Explore space, find hidden objects and beat your high score in this esoteric resource management puzzle! Fling radioactive waste into orbit and enjoy the medita",
-    "id": "games:steam:4606410",
-    "media": "games",
-    "title": "Waste No Space",
-    "score": 0,
-    "reason": ""
-   },
-   {
-    "original_title": "",
-    "date": "2026 年 12 月 11 日",
-    "creators": [
-     "Fizzbox"
-    ],
-    "tags": [
-     "休闲",
-     "独立",
-     "模拟"
-    ],
-    "rating": null,
-    "rating_count": null,
-    "price": {
-     "final": 22.5,
-     "original": 25.0,
-     "discount": 10
-    },
-    "url": "https://store.steampowered.com/app/3498670/",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3498670/3ac4056041bcc4ceb93290370fb9865a11c84835/header.jpg?t=1796998547",
-    "signal": "新作",
-    "signal_note": "-10%",
-    "summary": "世界大洋共有 1,335,000,000 km³ 海水。你有一根吸管。开喝吧。一款第一人称增量游戏：喝水、跑厕所、雇帮手、换更大的喝水工具，看着海水一点点退下去。没错，真的能喝到见底。",
-    "id": "games:steam:3498670",
-    "media": "games",
-    "title": "Drink the Ocean",
-    "score": 0,
-    "reason": ""
-   },
-   {
-    "original_title": "",
-    "date": "2026 年 12 月 11 日",
-    "creators": [
-     "Armored Cat",
-     "2Tellers"
-    ],
-    "tags": [
-     "休闲",
-     "独立",
-     "模拟"
-    ],
-    "rating": null,
-    "rating_count": null,
-    "price": {
-     "final": 23.4,
-     "original": 26.0,
-     "discount": 10
-    },
-    "url": "https://store.steampowered.com/app/4930070/",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4930070/0611f09937637a4c0c059d16135310662e1bee96/header.jpg?t=1796994407",
-    "signal": "新作",
-    "signal_note": "-10%",
-    "summary": "爷爷退休后，每天都在摆弄他心爱的玩具火车。如今，车站需要一位新站长，这份责任落到了孙子亚伯拉罕肩上。接待乘客，解锁技能树中的强大能力，在这款温馨的增量式 Roguelite 游戏中打造属于你的铁路帝国。",
-    "id": "games:steam:4930070",
-    "media": "games",
-    "title": "Grandpa Loves Trains",
-    "score": 0,
-    "reason": ""
-   },
-   {
-    "original_title": "",
-    "date": "2026 年 12 月 11 日",
-    "creators": [
-     "Driment Studio"
-    ],
-    "tags": [
-     "独立",
-     "模拟"
-    ],
-    "rating": null,
-    "rating_count": null,
-    "price": {
-     "final": 22.5,
-     "original": 25.0,
-     "discount": 10
-    },
-    "url": "https://store.steampowered.com/app/5574190/",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5574190/8134bde1e198c9a1379fb39ee58f90a60a66dbd3/header.jpg?t=1796994009",
-    "signal": "新作",
-    "signal_note": "-10%",
-    "summary": "Watch history's nuclear explosions in VR, from the ground and from the air: Hiroshima and Nagasaki in 1945, the first test at Trinity and the Tsar Bomba, the la",
-    "id": "games:steam:5574190",
-    "media": "games",
-    "title": "Atomic Witness: Nuclear Bomb VR",
-    "score": 0,
-    "reason": ""
-   },
-   {
-    "original_title": "",
-    "date": "2026 年 12 月 11 日",
-    "creators": [
-     "Pablo Martin Muñoz"
-    ],
-    "tags": [
-     "独立",
-     "模拟",
-     "体育",
-     "策略"
-    ],
-    "rating": null,
-    "rating_count": null,
-    "price": {
-     "final": 17.1,
-     "original": 19.0,
-     "discount": 10
-    },
-    "url": "https://store.steampowered.com/app/5636060/",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5636060/bf025a7078b50c0dff21e0d30ccdca0ac56ff11e/header.jpg?t=1796992366",
-    "signal": "新作",
-    "signal_note": "-10%",
-    "summary": "⚽ Old-school football management is back! 🏆 Take charge of your club, sign players, manage finances and fight for glory. 🇦🇷🇪🇸 207 clubs across Argentina and Spa",
-    "id": "games:steam:5636060",
-    "media": "games",
-    "title": "ProManager Retro",
-    "score": 0,
-    "reason": ""
-   },
-   {
-    "original_title": "",
-    "date": "2026 年 12 月 11 日",
-    "creators": [
-     "UNHANDLED Games"
-    ],
-    "tags": [
      "角色扮演",
      "策略"
     ],
     "rating": null,
     "rating_count": null,
     "price": {
-     "final": 31.5,
-     "original": 35.0,
-     "discount": 10
+     "final": 15.0,
+     "original": 15.0,
+     "discount": 0
     },
-    "url": "https://store.steampowered.com/app/3852690/",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3852690/790f636f319f3f07585ed5609f2df5997c5bb382/header.jpg?t=1796992324",
+    "url": "https://store.steampowered.com/app/5382880/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5382880/fc64dc295b1c61a74885a7d2d0fcda0b3ac2ca3e/header.jpg?t=1797069256",
     "signal": "新作",
-    "signal_note": "-10%",
-    "summary": "Fight your way through 100 stages in this turn-based dark fantasy roguelike. Pick one of three gladiators, outwit bosses and elites, and collect relics that cha",
-    "id": "games:steam:3852690",
+    "signal_note": "",
+    "summary": "翻开卡牌，连续攻击，在火把熄灭前找到钥匙。Zifir 是一款回合制地下城探索游戏。每翻开一张牌，都可能发现武器、触发陷阱，或让怪物有机会发动攻击.",
+    "id": "games:steam:5382880",
     "media": "games",
-    "title": "WISH WITCH",
+    "title": "Zifir: Cards of the Depths",
     "score": 0,
     "reason": ""
    },
    {
     "original_title": "",
-    "date": "2026 年 12 月 11 日",
+    "date": "2026 年 12 月 12 日",
     "creators": [
-     "Vj Tenacious"
-    ],
-    "tags": [
-     "休闲",
-     "独立",
-     "模拟",
-     "策略"
-    ],
-    "rating": null,
-    "rating_count": null,
-    "price": {
-     "final": 27.9,
-     "original": 31.0,
-     "discount": 10
-    },
-    "url": "https://store.steampowered.com/app/5443950/",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5443950/f174ddbbf480a191ac6a0ce7e8b167fbea898ae1/header.jpg?t=1796990727",
-    "signal": "新作",
-    "signal_note": "-10%",
-    "summary": "打造由物理驱动的混乱工厂。砍树、采矿，再用传送带、斜坡、风扇、活塞和起重机接住倾泻而下的矿石洪流，将其熔炼、加工成商品，并装满卡车。每件物品都是真实的物理对象，因此每套装置都令人拍案叫绝地难以预测。",
-    "id": "games:steam:5443950",
-    "media": "games",
-    "title": "Ore Express",
-    "score": 0,
-    "reason": ""
-   },
-   {
-    "original_title": "",
-    "date": "2026 年 12 月 11 日",
-    "creators": [
-     "White Courser Games"
-    ],
-    "tags": [
-     "策略"
-    ],
-    "rating": null,
-    "rating_count": null,
-    "price": {
-     "final": 18.7,
-     "original": 22.0,
-     "discount": 15
-    },
-    "url": "https://store.steampowered.com/app/5452890/",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5452890/94ad1aeea101ce4d780a9915c74f48b90dbd6275/header.jpg?t=1796990425",
-    "signal": "新作",
-    "signal_note": "-15%",
-    "summary": "在《Fog &amp; Iron》中指挥柴油朋克舰队！这是一款 1930 年代橡皮管动画风格的回合制海战 Roguelike。在 10x10 战术网格上穿透迷雾猎杀敌舰，摧毁舰体核心反应堆，招募 18 位舰长，征服 5 片险恶海域。",
-    "id": "games:steam:5452890",
-    "media": "games",
-    "title": "Fog & Iron: Broadside",
-    "score": 0,
-    "reason": ""
-   },
-   {
-    "original_title": "",
-    "date": "2026 年 12 月 11 日",
-    "creators": [
-     "Sanobusiness S.R.L."
+     "SlySquids"
     ],
     "tags": [
      "休闲",
@@ -1000,18 +853,18 @@
     "rating": null,
     "rating_count": null,
     "price": {
-     "final": 20.8,
-     "original": 26.0,
-     "discount": 20
+     "final": 11.28,
+     "original": 11.28,
+     "discount": 0
     },
-    "url": "https://store.steampowered.com/app/5433010/",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5433010/b0a897d40b482fea15185494cbc30bb942a9ad00/header.jpg?t=1796990054",
+    "url": "https://store.steampowered.com/app/4596350/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4596350/dd7d45ca78cd37bb55f49ee7b4fc388fc9c38c6d/header.jpg?t=1797066483",
     "signal": "新作",
-    "signal_note": "-20%",
-    "summary": "一款发生在法老陵墓中的温馨3D恐怖整理游戏。在学者们到来之前清理每一间墓室，同时你的配音考古学家会对一切大吐苦水。利用诸神的馈赠，发现隐藏的秘密；如果亡灵靠得太近，就切换到温馨模式。",
-    "id": "games:steam:5433010",
+    "signal_note": "",
+    "summary": "在桌面一角，打理一座小小的像素农场。种一次就能反复收获，忙着工作时，收成也会越积越多。休息时点一下镰刀就能全部收走，还可以把好友的农田和自己的并排摆在一起！",
+    "id": "games:steam:4596350",
     "media": "games",
-    "title": "Rest in Order: Cozy Tomb Tidy Up",
+    "title": "DeskFarm: Idle Garden",
     "score": 0,
     "reason": ""
    },
@@ -1019,14 +872,129 @@
     "original_title": "",
     "date": "2026 年 12 月 11 日",
     "creators": [
-     "upeum Studio"
+     "MYSTERY CROWN"
     ],
     "tags": [
+     "冒险",
      "休闲",
      "独立",
-     "免费开玩",
-     "设计和插画",
-     "教育"
+     "角色扮演",
+     "模拟"
+    ],
+    "rating": null,
+    "rating_count": 305,
+    "price": {
+     "final": 29.75,
+     "original": 35.0,
+     "discount": 15
+    },
+    "url": "https://store.steampowered.com/app/5427600/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5427600/a496ccbb2e1909035af80c23129dfa5d864b7ea1/header_schinese.jpg?t=1797062036",
+    "signal": "新作",
+    "signal_note": "-15%",
+    "summary": "《天平游戏2》是一款第一视角沉浸式真人互动影游，玩家将继续扮演张诚，暗中追查星缘情感陪伴网站背后的黑暗阴谋。玩家需要与13位女主，一起参与多轮游戏挑战，过程中做出不同的选择，触发不同的剧情分支，从而与不同女主走到最后不同的结局。",
+    "id": "games:steam:5427600",
+    "media": "games",
+    "title": "天平游戏2 Inner Scales 2",
+    "score": 0,
+    "reason": ""
+   },
+   {
+    "original_title": "",
+    "date": "2026 年 12 月 11 日",
+    "creators": [
+     "Jeffrey"
+    ],
+    "tags": [
+     "动作",
+     "独立"
+    ],
+    "rating": null,
+    "rating_count": null,
+    "price": {
+     "final": 17.6,
+     "original": 22.0,
+     "discount": 20
+    },
+    "url": "https://store.steampowered.com/app/5614760/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5614760/ef0117e95714c202ea1e9508f72962fe748528b9/header.jpg?t=1797060160",
+    "signal": "新作",
+    "signal_note": "-20%",
+    "summary": "有没有在枪战打到一半，突然忘记怎么开枪过？在 BONKABIND 里，玩家可以互相交换对方的键盘和鼠标控制按键！上一秒你还是神枪手，下一秒却开始倒着跑、莫名其妙蹲下，甚至连射击键跑到哪里去了都不知道。",
+    "id": "games:steam:5614760",
+    "media": "games",
+    "title": "BONKABIND",
+    "score": 0,
+    "reason": ""
+   },
+   {
+    "original_title": "",
+    "date": "2026 年 12 月 11 日",
+    "creators": [
+     "Batu"
+    ],
+    "tags": [
+     "动作"
+    ],
+    "rating": null,
+    "rating_count": null,
+    "price": {
+     "final": 28.0,
+     "original": 28.0,
+     "discount": 0
+    },
+    "url": "https://store.steampowered.com/app/4894140/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4894140/eefb0a4dc30a21fe79b2e55e53a3e91fec7ae9b2/header.jpg?t=1797059193",
+    "signal": "新作",
+    "signal_note": "",
+    "summary": "Muhit is a story-driven adventure set in an alternative 1990s Istanbul. Search for your missing family, explore the city, meet dangerous people, and slowly clim",
+    "id": "games:steam:4894140",
+    "media": "games",
+    "title": "Muhit",
+    "score": 0,
+    "reason": ""
+   },
+   {
+    "original_title": "",
+    "date": "2026 年 12 月 11 日",
+    "creators": [
+     "Mapleveil Studios"
+    ],
+    "tags": [
+     "冒险",
+     "休闲",
+     "独立"
+    ],
+    "rating": null,
+    "rating_count": null,
+    "price": {
+     "final": 33.6,
+     "original": 42.0,
+     "discount": 20
+    },
+    "url": "https://store.steampowered.com/app/5362650/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5362650/7bb4484f1635f616a5526f9de568306c400c6795/header.jpg?t=1797051038",
+    "signal": "新作",
+    "signal_note": "-20%",
+    "summary": "UNDIVIDED is a dark fantasy romance visual novel where your choices matter. As a corrupt sickness spreads across the land, your own life takes on new meaning. T",
+    "id": "games:steam:5362650",
+    "media": "games",
+    "title": "UNDIVIDED",
+    "score": 0,
+    "reason": ""
+   },
+   {
+    "original_title": "",
+    "date": "2026 年 12 月 11 日",
+    "creators": [
+     "Armada Interactive"
+    ],
+    "tags": [
+     "冒险",
+     "休闲",
+     "独立",
+     "模拟",
+     "免费开玩"
     ],
     "rating": null,
     "rating_count": null,
@@ -1035,14 +1003,14 @@
      "original": 0.0,
      "discount": 0
     },
-    "url": "https://store.steampowered.com/app/4341170/",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4341170/fd727bad2840b07ed5e58d48d1e07541acc48e93/header.jpg?t=1796989931",
+    "url": "https://store.steampowered.com/app/5266510/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5266510/da254da0b08dfdf95d7d9e9839bbb375c324dc87/header.jpg?t=1797050200",
     "signal": "新作",
     "signal_note": "",
-    "summary": "upeum 是一款为创作者打造的免费绘画软件。从插画、漫画原稿到像素动画，都能用压感画笔和图层完成，参考图也能和作品一起保存。用 3D 场景摆好构图；想练练基本功时，试试软件内置的基础练习。",
-    "id": "games:steam:4341170",
+    "summary": "Fishpals is a cozy multiplayer fishing adventure. Explore colorful worlds with up to 16 players at once, including friends. Reel in unusual catches, hatch compa",
+    "id": "games:steam:5266510",
     "media": "games",
-    "title": "upeum",
+    "title": "Fishpals",
     "score": 0,
     "reason": ""
    },
@@ -1050,9 +1018,155 @@
     "original_title": "",
     "date": "2026 年 12 月 11 日",
     "creators": [
-     "Willworks"
+     "崩溃猛犸"
     ],
     "tags": [
+     "独立",
+     "角色扮演",
+     "策略"
+    ],
+    "rating": null,
+    "rating_count": null,
+    "price": {
+     "final": 32.4,
+     "original": 36.0,
+     "discount": 10
+    },
+    "url": "https://store.steampowered.com/app/4898730/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4898730/8442d801aa9d94de164e425d40275978a3927fc7/header_schinese.jpg?t=1797051807",
+    "signal": "新作",
+    "signal_note": "-10%",
+    "summary": "从半岛的贫农之子，到陆军士官学校的风云人物，再到权倾一国的大统领——最终站上历史的审判席。《全小将》是一款历史养成视觉小说：以回合规划主角的一生，读书、锻炼、钻营、博弈，在每一个关键节点接受时代无情的考验。一步踏错，便是另一种人生。近六十年的风云激荡，这条从茅草屋到总统府的路，你能走到第几步？",
+    "id": "games:steam:4898730",
+    "media": "games",
+    "title": "全小将",
+    "score": 0,
+    "reason": ""
+   },
+   {
+    "original_title": "",
+    "date": "2026 年 12 月 11 日",
+    "creators": [
+     "genAlien"
+    ],
+    "tags": [
+     "音频制作",
+     "实用工具"
+    ],
+    "rating": null,
+    "rating_count": null,
+    "price": {
+     "final": 46.2,
+     "original": 77.0,
+     "discount": 40
+    },
+    "url": "https://store.steampowered.com/app/5116290/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5116290/2ea50c6ab918d8293c08a3c5175d5199925046cc/header.jpg?t=1797049277",
+    "signal": "新作",
+    "signal_note": "-40%",
+    "summary": "Take control of Windows audio and system actions with AeonDeck. A lightweight command mixer featuring per-app routing, customizable macro and endpoint shortcuts",
+    "id": "games:steam:5116290",
+    "media": "games",
+    "title": "AeonDeck",
+    "score": 0,
+    "reason": ""
+   },
+   {
+    "original_title": "",
+    "date": "2026 年 12 月 11 日",
+    "creators": [
+     "Andrew Ramirez"
+    ],
+    "tags": [
+     "设计和插画",
+     "实用工具"
+    ],
+    "rating": null,
+    "rating_count": null,
+    "price": {
+     "final": 22.5,
+     "original": 25.0,
+     "discount": 10
+    },
+    "url": "https://store.steampowered.com/app/5251640/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5251640/7eea46f8400cd3a3ec14d914ab01ad6d42c91a31/header.jpg?t=1797058353",
+    "signal": "新作",
+    "signal_note": "-10%",
+    "summary": "Bring your Mac desktop to life with 37 built-in wallpapers, from rolling ocean waves to music visualizers. Customize each display, rotate your favorites, and di",
+    "id": "games:steam:5251640",
+    "media": "games",
+    "title": "LiveWallpaper Pro",
+    "score": 0,
+    "reason": ""
+   },
+   {
+    "original_title": "",
+    "date": "2026 年 12 月 11 日",
+    "creators": [
+     "Don'tSayGame"
+    ],
+    "tags": [
+     "独立",
+     "角色扮演",
+     "模拟",
+     "策略"
+    ],
+    "rating": null,
+    "rating_count": null,
+    "price": {
+     "final": 19.5,
+     "original": 26.0,
+     "discount": 25
+    },
+    "url": "https://store.steampowered.com/app/4988230/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4988230/cd6e6439c3d26d27bf0e8eb13acd1d41f82a3234/header.jpg?t=1797045246",
+    "signal": "新作",
+    "signal_note": "-25%",
+    "summary": "以六角格战场为舞台的二战回合制策略游戏。指挥美国、德国、日本或英国，征战13场历史战役，掌控地形、战争迷雾与兵种克制。",
+    "id": "games:steam:4988230",
+    "media": "games",
+    "title": "WWII Commanders",
+    "score": 0,
+    "reason": ""
+   },
+   {
+    "original_title": "",
+    "date": "2026 年 12 月 11 日",
+    "creators": [
+     "Hachi Eito"
+    ],
+    "tags": [
+     "动作",
+     "独立",
+     "体育"
+    ],
+    "rating": null,
+    "rating_count": null,
+    "price": {
+     "final": 11.4,
+     "original": 19.0,
+     "discount": 40
+    },
+    "url": "https://store.steampowered.com/app/5361240/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5361240/ac22da31c23bad92226a666bf9f6c6f7994ea12a/header.jpg?t=1797085358",
+    "signal": "新作",
+    "signal_note": "-40%",
+    "summary": "SMASH EDEN 的规则很简单：击破对手的屏障，再用扣杀把球打进缺口。不必打碎所有屏障，一球就有机会逆转战局。Eden 王国世代通过这项球赛决定王位归属。如今国王已逝，8位宫廷击使为争夺王座展开激战。",
+    "id": "games:steam:5361240",
+    "media": "games",
+    "title": "SMASH EDEN",
+    "score": 0,
+    "reason": ""
+   },
+   {
+    "original_title": "",
+    "date": "2026 年 12 月 11 日",
+    "creators": [
+     "Jelly Works Studio"
+    ],
+    "tags": [
+     "休闲",
+     "独立",
      "策略"
     ],
     "rating": null,
@@ -1062,14 +1176,14 @@
      "original": 19.0,
      "discount": 20
     },
-    "url": "https://store.steampowered.com/app/4667510/",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4667510/38cca4f771a19edd9aab1370df0823f6acfe27f0/header.jpg?t=1796989119",
+    "url": "https://store.steampowered.com/app/5523510/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5523510/0ef40b2f5330b1545525a97772570723459e9852/header_schinese.jpg?t=1797058479",
     "signal": "新作",
     "signal_note": "-20%",
-    "summary": "Defend your campfire in a rogue-like RTS where strategy meets deckbuilding. Earn runes, build a powerful card deck, and adapt your army to survive relentless wa",
-    "id": "games:steam:4667510",
+    "summary": "果冻洪水来袭！建造防御塔、调整炮口方向，召唤导弹、果冻陨石和冰冻光束，挡住成千上万只果冻怪。小巧耐玩的塔防：10 章 30 个精心设计的关卡、多变的天气、10 种防御塔和一棵庞大的天赋树，守护你的小镇。",
+    "id": "games:steam:5523510",
     "media": "games",
-    "title": "ManaBorne",
+    "title": "果冻防线",
     "score": 0,
     "reason": ""
    },
@@ -1077,151 +1191,27 @@
     "original_title": "",
     "date": "2026 年 12 月 11 日",
     "creators": [
-     "Silent Paradox"
+     "R.H. Industries"
     ],
     "tags": [
-     "动作",
+     "休闲",
      "独立"
     ],
     "rating": null,
     "rating_count": null,
     "price": {
-     "final": 47.0,
-     "original": 47.0,
-     "discount": 0
+     "final": 8.04,
+     "original": 12.0,
+     "discount": 33
     },
-    "url": "https://store.steampowered.com/app/4646180/",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4646180/8a71febb87a1fe997879dc14b4a299620dd550fa/header.jpg?t=1796987809",
+    "url": "https://store.steampowered.com/app/5167150/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5167150/387562fc78f396494f30aa701ca7de8452332669/header.jpg?t=1797041041",
     "signal": "新作",
-    "signal_note": "",
-    "summary": "一款多人合作驱魔游戏：调查闹鬼地点，收集证据以辨明恶魔的种类，并举行正确的仪式将其驱逐——赶在它猎杀你之前。",
-    "id": "games:steam:4646180",
+    "signal_note": "-33%",
+    "summary": "《超级弹珠机》是一款带有 Roguelite 元素的弹珠射击游戏。获取独特弹珠核心，改造专属弹珠台，组合不同道具与弹珠，打出你的爆分纪录！抛开烦恼，尽情发射——现在就来挑战最高分！",
+    "id": "games:steam:5167150",
     "media": "games",
-    "title": "Rituals of Demons",
-    "score": 0,
-    "reason": ""
-   },
-   {
-    "original_title": "",
-    "date": "2026 年 12 月 11 日",
-    "creators": [
-     "Royue Games"
-    ],
-    "tags": [
-     "动作",
-     "休闲",
-     "独立",
-     "角色扮演",
-     "免费开玩"
-    ],
-    "rating": null,
-    "rating_count": null,
-    "price": {
-     "final": 15.0,
-     "original": 15.0,
-     "discount": 0
-    },
-    "url": "https://store.steampowered.com/app/5584470/",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5584470/f35c89f77b8e2d21d74a4a1ec494c16662926225/header.jpg?t=1796986750",
-    "signal": "新作",
-    "signal_note": "",
-    "summary": "Extra Boost 解除一次只能使用一种增益的限制：所有血清和商店增益都能同时生效。它还会解锁四合一的末日鸡尾酒，并赠送 1 小时作为欢迎礼物。需要 Task Bar Deads。",
-    "id": "games:steam:5584470",
-    "media": "games",
-    "title": "Task Bar Deads - Extra Boost",
-    "score": 0,
-    "reason": ""
-   },
-   {
-    "original_title": "",
-    "date": "2026 年 12 月 11 日",
-    "creators": [
-     "Royue Games"
-    ],
-    "tags": [
-     "动作",
-     "休闲",
-     "独立",
-     "角色扮演",
-     "免费开玩"
-    ],
-    "rating": null,
-    "rating_count": null,
-    "price": {
-     "final": 13.0,
-     "original": 13.0,
-     "discount": 0
-    },
-    "url": "https://store.steampowered.com/app/5584350/",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5584350/63283341ab29c22b9a697e3c365fc7cc730500c2/header.jpg?t=1796986747",
-    "signal": "新作",
-    "signal_note": "",
-    "summary": "Extra Inventory 永久开启一页额外的 64 格仓库。存放更多在任务栏冒险中获得的战利品、装备和制作材料，背包和仓库满了也不必丢下任何东西。需要 Task Bar Deads。",
-    "id": "games:steam:5584350",
-    "media": "games",
-    "title": "Task Bar Deads - Extra Inventory",
-    "score": 0,
-    "reason": ""
-   },
-   {
-    "original_title": "",
-    "date": "2026 年 12 月 11 日",
-    "creators": [
-     "Royue Games"
-    ],
-    "tags": [
-     "动作",
-     "休闲",
-     "独立",
-     "角色扮演",
-     "免费开玩"
-    ],
-    "rating": null,
-    "rating_count": null,
-    "price": {
-     "final": 15.0,
-     "original": 15.0,
-     "discount": 0
-    },
-    "url": "https://store.steampowered.com/app/5584190/",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5584190/4c2cc16cffe155982797097d24c578ecaa3726a4/header.jpg?t=1796986743",
-    "signal": "新作",
-    "signal_note": "",
-    "summary": "狗狗 Rex 会在 Windows 任务栏上加入你的幸存者。它走在你身边，自行攻击僵尸，并解锁技能树中的看门狗和捡回来！技能。冒险间隙，它会在你的金库篝火旁休息。需要 Task Bar Deads。",
-    "id": "games:steam:5584190",
-    "media": "games",
-    "title": "Task Bar Deads - Dog Rex",
-    "score": 0,
-    "reason": ""
-   },
-   {
-    "original_title": "",
-    "date": "2026 年 12 月 11 日",
-    "creators": [
-     "RoG"
-    ],
-    "tags": [
-     "动作",
-     "休闲",
-     "独立",
-     "角色扮演",
-     "免费开玩"
-    ],
-    "rating": null,
-    "rating_count": null,
-    "price": {
-     "final": 15.0,
-     "original": 15.0,
-     "discount": 0
-    },
-    "url": "https://store.steampowered.com/app/5662880/",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5662880/4de4e259536c6833d9e19cbf61883835740bc6f3/header.jpg?t=1796986732",
-    "signal": "新作",
-    "signal_note": "",
-    "summary": "背包装不下的战利品会直接进仓库，你工作时不会再有东西留在地上。",
-    "id": "games:steam:5662880",
-    "media": "games",
-    "title": "Task Bar Deads - Auto Stash",
+    "title": "Super Marble Machine",
     "score": 0,
     "reason": ""
    }
