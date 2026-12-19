@@ -1,0 +1,1235 @@
+{
+ "date": "2026-12-19",
+ "generated_at": "2026-12-19T04:59:39+00:00",
+ "stats": {
+  "books": {
+   "fetched": 16,
+   "candidates": 12,
+   "picked": 0,
+   "engine": "rule"
+  },
+  "movies": {
+   "fetched": 0,
+   "candidates": 0,
+   "picked": 0,
+   "engine": "rule"
+  },
+  "games": {
+   "fetched": 32,
+   "candidates": 31,
+   "picked": 0,
+   "engine": "rule"
+  }
+ },
+ "items": [],
+ "candidates": {
+  "books": [
+   {
+    "original_title": "",
+    "date": "2026",
+    "creators": [
+     "Qian Kun"
+    ],
+    "tags": [
+     "小说",
+     "Fiction, literary"
+    ],
+    "rating": null,
+    "rating_count": null,
+    "price": null,
+    "url": "https://openlibrary.org/works/OL45789790W",
+    "image": "",
+    "signal": "新作",
+    "signal_note": "「小说」新书",
+    "summary": "",
+    "id": "books:ol:OL45789790W",
+    "media": "books",
+    "title": "春艳 (Radiance of Spring)",
+    "score": 37,
+    "reason": "属于你喜欢的「小说」。"
+   },
+   {
+    "original_title": "",
+    "date": "2026",
+    "creators": [
+     "夏目漱石",
+     "Sujie Li",
+     "Yuanyuan Sun"
+    ],
+    "tags": [
+     "小说",
+     "Fiction, general"
+    ],
+    "rating": null,
+    "rating_count": null,
+    "price": null,
+    "url": "https://openlibrary.org/works/OL45154794W",
+    "image": "",
+    "signal": "新作",
+    "signal_note": "「小说」新书",
+    "summary": "",
+    "id": "books:ol:OL45154794W",
+    "media": "books",
+    "title": "And Then",
+    "score": 37,
+    "reason": "属于你喜欢的「小说」。"
+   },
+   {
+    "original_title": "",
+    "date": "2026",
+    "creators": [
+     "Houxia Li"
+    ],
+    "tags": [
+     "小说",
+     "Fiction, general"
+    ],
+    "rating": null,
+    "rating_count": null,
+    "price": null,
+    "url": "https://openlibrary.org/works/OL45618022W",
+    "image": "",
+    "signal": "新作",
+    "signal_note": "「小说」新书",
+    "summary": "",
+    "id": "books:ol:OL45618022W",
+    "media": "books",
+    "title": "二里地",
+    "score": 37,
+    "reason": "属于你喜欢的「小说」。"
+   },
+   {
+    "original_title": "",
+    "date": "2026",
+    "creators": [
+     "Xingwu Liu"
+    ],
+    "tags": [
+     "小说",
+     "Fiction, biographical & autofiction",
+     "Fiction, general"
+    ],
+    "rating": null,
+    "rating_count": null,
+    "price": null,
+    "url": "https://openlibrary.org/works/OL45625352W",
+    "image": "",
+    "signal": "新作",
+    "signal_note": "「小说」新书",
+    "summary": "",
+    "id": "books:ol:OL45625352W",
+    "media": "books",
+    "title": "夕阳下的憧憬",
+    "score": 37,
+    "reason": "属于你喜欢的「小说」。"
+   },
+   {
+    "original_title": "",
+    "date": "2026",
+    "creators": [
+     "Mélusine Martin",
+     "T. K. Diem Nguyen",
+     "Hotsina Maryna"
+    ],
+    "tags": [
+     "小说",
+     "Fiction, religious",
+     "Mind and body"
+    ],
+    "rating": null,
+    "rating_count": null,
+    "price": null,
+    "url": "https://openlibrary.org/works/OL46106467W",
+    "image": "",
+    "signal": "新作",
+    "signal_note": "「小说」新书",
+    "summary": "",
+    "id": "books:ol:OL46106467W",
+    "media": "books",
+    "title": "The Five Kings (Trad. Chinese)",
+    "score": 37,
+    "reason": "属于你喜欢的「小说」。"
+   },
+   {
+    "original_title": "",
+    "date": "2026",
+    "creators": [
+     "Mélusine Martin",
+     "T. K. Diem Nguyen",
+     "Hotsina Maryna"
+    ],
+    "tags": [
+     "小说",
+     "Fiction, religious",
+     "Mind and body"
+    ],
+    "rating": null,
+    "rating_count": null,
+    "price": null,
+    "url": "https://openlibrary.org/works/OL46107280W",
+    "image": "",
+    "signal": "新作",
+    "signal_note": "「小说」新书",
+    "summary": "",
+    "id": "books:ol:OL46107280W",
+    "media": "books",
+    "title": "The Five Kings (Simp. Chinese)",
+    "score": 37,
+    "reason": "属于你喜欢的「小说」。"
+   },
+   {
+    "original_title": "",
+    "date": "2026",
+    "creators": [
+     "George Hatcher"
+    ],
+    "tags": [
+     "小说",
+     "Fiction, romance, contemporary",
+     "Fiction, romance, general"
+    ],
+    "rating": null,
+    "rating_count": null,
+    "price": null,
+    "url": "https://openlibrary.org/works/OL46099964W",
+    "image": "",
+    "signal": "新作",
+    "signal_note": "「小说」新书",
+    "summary": "",
+    "id": "books:ol:OL46099964W",
+    "media": "books",
+    "title": "Ninety Minutes",
+    "score": 37,
+    "reason": "属于你喜欢的「小说」。"
+   },
+   {
+    "original_title": "",
+    "date": "2026",
+    "creators": [
+     "Hong Xian"
+    ],
+    "tags": [
+     "小说",
+     "Fiction, fantasy, epic",
+     "Fiction, fantasy, general"
+    ],
+    "rating": 0.0,
+    "rating_count": 0,
+    "price": null,
+    "url": "https://openlibrary.org/works/OL46000889W",
+    "image": "",
+    "signal": "新作",
+    "signal_note": "「小说」新书",
+    "summary": "",
+    "id": "books:ol:OL46000889W",
+    "media": "books",
+    "title": "Journey to the Four Directions",
+    "score": 37,
+    "reason": "属于你喜欢的「小说」。"
+   },
+   {
+    "original_title": "",
+    "date": "2026",
+    "creators": [
+     "Jimo Pangzi"
+    ],
+    "tags": [
+     "小说",
+     "Fiction, romance, general"
+    ],
+    "rating": 0.0,
+    "rating_count": 0,
+    "price": null,
+    "url": "https://openlibrary.org/works/OL45035038W",
+    "image": "",
+    "signal": "新作",
+    "signal_note": "「小说」新书",
+    "summary": "",
+    "id": "books:ol:OL45035038W",
+    "media": "books",
+    "title": "Web of the White Swan",
+    "score": 37,
+    "reason": "属于你喜欢的「小说」。"
+   },
+   {
+    "original_title": "",
+    "date": "2025",
+    "creators": [
+     "Zhiya Liang"
+    ],
+    "tags": [
+     "小说",
+     "Fiction, general"
+    ],
+    "rating": null,
+    "rating_count": null,
+    "price": null,
+    "url": "https://openlibrary.org/works/OL44609049W",
+    "image": "",
+    "signal": "新作",
+    "signal_note": "「小说」新书",
+    "summary": "",
+    "id": "books:ol:OL44609049W",
+    "media": "books",
+    "title": "Legacy upon the Galactic Shore",
+    "score": 37,
+    "reason": "属于你喜欢的「小说」。"
+   },
+   {
+    "original_title": "",
+    "date": "2025",
+    "creators": [
+     "Tedson Games"
+    ],
+    "tags": [
+     "小说",
+     "Games",
+     "Fiction, mystery & detective, cozy, general"
+    ],
+    "rating": null,
+    "rating_count": null,
+    "price": null,
+    "url": "https://openlibrary.org/works/OL45609658W",
+    "image": "",
+    "signal": "新作",
+    "signal_note": "「小说」新书",
+    "summary": "",
+    "id": "books:ol:OL45609658W",
+    "media": "books",
+    "title": "Mystery Sudoku",
+    "score": 37,
+    "reason": "属于你喜欢的「小说」。"
+   },
+   {
+    "original_title": "",
+    "date": "2025",
+    "creators": [
+     "Hope Grace"
+    ],
+    "tags": [
+     "小说",
+     "Fiction, science fiction, general",
+     "Fiction, visionary & metaphysical"
+    ],
+    "rating": 0.0,
+    "rating_count": 0,
+    "price": null,
+    "url": "https://openlibrary.org/works/OL42430261W",
+    "image": "",
+    "signal": "新作",
+    "signal_note": "「小说」新书",
+    "summary": "",
+    "id": "books:ol:OL42430261W",
+    "media": "books",
+    "title": "Voyage Throughout Planet Guoke",
+    "score": 37,
+    "reason": "属于你喜欢的「小说」。"
+   }
+  ],
+  "movies": [],
+  "games": [
+   {
+    "original_title": "",
+    "date": "2021 年 3 月 25 日",
+    "creators": [
+     "Hazelight Studios"
+    ],
+    "tags": [
+     "动作",
+     "冒险"
+    ],
+    "rating": null,
+    "rating_count": 224853,
+    "price": {
+     "final": 39.6,
+     "original": 198.0,
+     "discount": 80
+    },
+    "url": "https://store.steampowered.com/app/1426210/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/header_schinese.jpg?t=1796999535",
+    "signal": "打折",
+    "signal_note": "-80%",
+    "summary": "游玩《双人成行》，踏上生命中最疯狂的旅程。利用好友通行证*邀请一位好友免费游玩，共同体验多种多样的乐趣，享受颠覆性的玩法挑战。",
+    "id": "games:steam:1426210",
+    "media": "games",
+    "title": "双人成行",
+    "score": 0,
+    "reason": ""
+   },
+   {
+    "original_title": "",
+    "date": "2016 年 2 月 26 日",
+    "creators": [
+     "ConcernedApe"
+    ],
+    "tags": [
+     "独立",
+     "角色扮演",
+     "模拟"
+    ],
+    "rating": null,
+    "rating_count": 911472,
+    "price": {
+     "final": 28.8,
+     "original": 48.0,
+     "discount": 40
+    },
+    "url": "https://store.steampowered.com/app/413150/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg?t=1786554168",
+    "signal": "打折",
+    "signal_note": "-40%",
+    "summary": "你继承了你爷爷在星露谷留下的老旧农场。带着爷爷留下的残旧工具和几枚硬币开始了你的新生活。你能适应这小镇上的生活并且将这个杂草丛生的老旧农场变成一个繁荣的家吗？",
+    "id": "games:steam:413150",
+    "media": "games",
+    "title": "Stardew Valley",
+    "score": 0,
+    "reason": ""
+   },
+   {
+    "original_title": "",
+    "date": "2023 年 8 月 3 日",
+    "creators": [
+     "Larian Studios"
+    ],
+    "tags": [
+     "冒险",
+     "角色扮演",
+     "策略"
+    ],
+    "rating": null,
+    "rating_count": 771957,
+    "price": {
+     "final": 174.2,
+     "original": 268.0,
+     "discount": 35
+    },
+    "url": "https://store.steampowered.com/app/1086940/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
+    "signal": "打折",
+    "signal_note": "-35%",
+    "summary": "《博德之门3》是一款以“龙与地下城”世界为背景的、强调故事与队伍冒险体验的角色扮演游戏。你的每一个选择，都会编织出一段关于同伴与背叛、生存与牺牲，以及至上力量诱惑的故事。",
+    "id": "games:steam:1086940",
+    "media": "games",
+    "title": "博德之门3",
+    "score": 0,
+    "reason": ""
+   },
+   {
+    "original_title": "",
+    "date": "2022 年 2 月 24 日",
+    "creators": [
+     "FromSoftware, Inc."
+    ],
+    "tags": [
+     "动作",
+     "角色扮演"
+    ],
+    "rating": null,
+    "rating_count": 843923,
+    "price": {
+     "final": 193.7,
+     "original": 298.0,
+     "discount": 35
+    },
+    "url": "https://store.steampowered.com/app/1245620/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
+    "signal": "打折",
+    "signal_note": "-35%",
+    "summary": "艾尔登法环是以正统黑暗奇幻世界为舞台的动作RPG游戏。 走进辽阔的场景与地下迷宫探索未知，挑战困难重重的险境，享受克服困境时的成就感吧。 不仅如此，登场角色之间的利害关系谱成的群像剧，更是不容错过。",
+    "id": "games:steam:1245620",
+    "media": "games",
+    "title": "艾尔登法环",
+    "score": 0,
+    "reason": ""
+   },
+   {
+    "original_title": "",
+    "date": "2019 年 12 月 5 日",
+    "creators": [
+     "Rockstar Games"
+    ],
+    "tags": [
+     "动作",
+     "冒险"
+    ],
+    "rating": null,
+    "rating_count": 895490,
+    "price": {
+     "final": 69.75,
+     "original": 279.0,
+     "discount": 75
+    },
+    "url": "https://store.steampowered.com/app/1174180/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
+    "signal": "打折",
+    "signal_note": "-75%",
+    "summary": "亚瑟·摩根和范德林德帮众是一群逃亡在外的亡命之徒。联邦侦探和赏金猎人在他们的身后穷追不舍，亚瑟一行人必须在广袤蛮荒的腹地上四处劫掠、挣扎求生。",
+    "id": "games:steam:1174180",
+    "media": "games",
+    "title": "Red Dead Redemption 2",
+    "score": 0,
+    "reason": ""
+   },
+   {
+    "original_title": "",
+    "date": "2025 年 3 月 4 日",
+    "creators": [
+     "Rockstar North"
+    ],
+    "tags": [
+     "动作",
+     "冒险",
+     "竞速"
+    ],
+    "rating": null,
+    "rating_count": 247195,
+    "price": {
+     "final": 74.5,
+     "original": 149.0,
+     "discount": 50
+    },
+    "url": "https://store.steampowered.com/app/3240220/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header_schinese.jpg?t=1781187782",
+    "signal": "打折",
+    "signal_note": "-50%",
+    "summary": "体验娱乐业轰动一时的 Grand Theft Auto V 和 Grand Theft Auto 在线模式：现已更新换代，拥有震撼的视觉效果、更快的加载速度、3D 音效及更多内容，另有为 GTA 在线模式玩家提供的独家内容。",
+    "id": "games:steam:3240220",
+    "media": "games",
+    "title": "Grand Theft Auto V 增强版",
+    "score": 0,
+    "reason": ""
+   },
+   {
+    "original_title": "",
+    "date": "2024 年 8 月 19 日",
+    "creators": [
+     "Game Science"
+    ],
+    "tags": [
+     "动作",
+     "冒险",
+     "角色扮演"
+    ],
+    "rating": null,
+    "rating_count": 886900,
+    "price": {
+     "final": 187.6,
+     "original": 268.0,
+     "discount": 30
+    },
+    "url": "https://store.steampowered.com/app/2358720/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/header_schinese.jpg?t=1760601605",
+    "signal": "打折",
+    "signal_note": "-30%",
+    "summary": "《黑神话：悟空》是一款以中国神话为背景的动作角色扮演游戏。你将扮演一位“天命人”，为了探寻昔日传说的真相，踏上一条充满危险与惊奇的西游之路。",
+    "id": "games:steam:2358720",
+    "media": "games",
+    "title": "黑神话：悟空",
+    "score": 0,
+    "reason": ""
+   },
+   {
+    "original_title": "",
+    "date": "2020 年 12 月 9 日",
+    "creators": [
+     "CD PROJEKT RED"
+    ],
+    "tags": [
+     "角色扮演"
+    ],
+    "rating": null,
+    "rating_count": 927593,
+    "price": {
+     "final": 89.4,
+     "original": 298.0,
+     "discount": 70
+    },
+    "url": "https://store.steampowered.com/app/1091500/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/4e88035f3a75e69e0ef2005fc611a7fafcb227e1/header_schinese.jpg?t=1794474878",
+    "signal": "打折",
+    "signal_note": "-70%",
+    "summary": "《赛博朋克 2077》是一款开放世界动作冒险 RPG 游戏。故事发生在暗黑未来的夜之城，一座五光十色、危机四伏的超级大都会，权力更迭和无尽的身体改造是这里不变的主题。",
+    "id": "games:steam:1091500",
+    "media": "games",
+    "title": "赛博朋克 2077",
+    "score": 0,
+    "reason": ""
+   },
+   {
+    "original_title": "",
+    "date": "2024 年 2 月 22 日",
+    "creators": [
+     "Endnight Games Ltd"
+    ],
+    "tags": [
+     "动作",
+     "冒险",
+     "独立",
+     "模拟"
+    ],
+    "rating": null,
+    "rating_count": 291562,
+    "price": {
+     "final": 29.16,
+     "original": 108.0,
+     "discount": 73
+    },
+    "url": "https://store.steampowered.com/app/1326470/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/header.jpg?t=1708624856",
+    "signal": "打折",
+    "signal_note": "-73%",
+    "summary": "你被派到了一座孤岛上，寻找一位失踪的亿万富翁，结果却发现自己深陷被食人生物占领的炼狱之地。你需要制作工具和武器、建造房屋，倾尽全力生存下去，无论独自一人还是与朋友一起——一切尽在这款新推出的开放世界恐怖生存模拟游戏中。",
+    "id": "games:steam:1326470",
+    "media": "games",
+    "title": "Sons Of The Forest",
+    "score": 0,
+    "reason": ""
+   },
+   {
+    "original_title": "",
+    "date": "2026 年 12 月 18 日",
+    "creators": [
+     "PlayGlutamate"
+    ],
+    "tags": [
+     "冒险",
+     "休闲",
+     "独立",
+     "角色扮演"
+    ],
+    "rating": null,
+    "rating_count": null,
+    "price": {
+     "final": 35.0,
+     "original": 35.0,
+     "discount": 0
+    },
+    "url": "https://store.steampowered.com/app/5047000/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5047000/d39b3c1650fecccf9ad826dbb6fb8a7f180d8abb/header.jpg?t=1797650584",
+    "signal": "新作",
+    "signal_note": "",
+    "summary": "Play as Carrot, a little bug who dives into The Dream of 100 Sheep in this cozy rpg puzzle adventure. Solve not-too-hard puzzles, meet interesting and unique ch",
+    "id": "games:steam:5047000",
+    "media": "games",
+    "title": "Carrot Count Sheep",
+    "score": 0,
+    "reason": ""
+   },
+   {
+    "original_title": "",
+    "date": "2026 年 12 月 18 日",
+    "creators": [
+     "trefun soft"
+    ],
+    "tags": [
+     "冒险",
+     "休闲",
+     "独立"
+    ],
+    "rating": null,
+    "rating_count": null,
+    "price": {
+     "final": 20.8,
+     "original": 26.0,
+     "discount": 20
+    },
+    "url": "https://store.steampowered.com/app/5289010/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5289010/889fbc2ea5537ec589378426b79f1218bef52164/header_schinese.jpg?t=1797648126",
+    "signal": "新作",
+    "signal_note": "-20%",
+    "summary": "一款只需对着麦克风说话，就能指挥现场AI特工“玛琪”的语音指令游戏。一边查看监控和手册，一边下达指示，挑战拆除炸弹、潜入、打听情报等18个任务。这个听错就会慌神、剪线前还会确认“真的吗？”的待命新人，会一点点成长为独当一面的搭档。",
+    "id": "games:steam:5289010",
+    "media": "games",
+    "title": "待命特工 玛琪",
+    "score": 0,
+    "reason": ""
+   },
+   {
+    "original_title": "",
+    "date": "2026 年 12 月 18 日",
+    "creators": [
+     "Alex"
+    ],
+    "tags": [
+     "动作",
+     "独立"
+    ],
+    "rating": null,
+    "rating_count": null,
+    "price": {
+     "final": 8.7,
+     "original": 8.7,
+     "discount": 0
+    },
+    "url": "https://store.steampowered.com/app/4534500/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4534500/97dc287e6ca4bd150ab396dc5a745bb58c36919e/header.jpg?t=1797646427",
+    "signal": "新作",
+    "signal_note": "",
+    "summary": "Experience the purest form of roguelike platforming as you GTFOH! Avoid the rising acid as you gain extra jumps and increase your movement speed and jump height",
+    "id": "games:steam:4534500",
+    "media": "games",
+    "title": "GTFOH",
+    "score": 0,
+    "reason": ""
+   },
+   {
+    "original_title": "",
+    "date": "2026 年 12 月 18 日",
+    "creators": [
+     "Lolick"
+    ],
+    "tags": [
+     "休闲",
+     "模拟"
+    ],
+    "rating": null,
+    "rating_count": null,
+    "price": {
+     "final": 20.0,
+     "original": 25.0,
+     "discount": 20
+    },
+    "url": "https://store.steampowered.com/app/4293020/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4293020/cced02f97fa3575aa46475c325d57671986852a8/header_schinese.jpg?t=1797645006",
+    "signal": "新作",
+    "signal_note": "-20%",
+    "summary": "在这款治愈系的模拟游戏里，你将趁父母在旁边聊天的时候跟表妹穗佳一起打发时间。可以摸摸他的头、陪她聊聊天、聊聊彼此喜欢的东西，不过千万别碰她的玩偶哦！你得在有限时间内把穗香哄开心才行。",
+    "id": "games:steam:4293020",
+    "media": "games",
+    "title": "表妹的心动嬉戏",
+    "score": 0,
+    "reason": ""
+   },
+   {
+    "original_title": "",
+    "date": "2026 年 12 月 18 日",
+    "creators": [
+     "Soda Elephant Studio"
+    ],
+    "tags": [
+     "休闲",
+     "独立",
+     "模拟"
+    ],
+    "rating": null,
+    "rating_count": null,
+    "price": {
+     "final": 36.0,
+     "original": 45.0,
+     "discount": 20
+    },
+    "url": "https://store.steampowered.com/app/5305270/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5305270/876d357f4513c25541abfc7cd90d224af465633d/header_schinese.jpg?t=1797644784",
+    "signal": "新作",
+    "signal_note": "-20%",
+    "summary": "在山谷中经营一间温暖的温泉旅馆。阅读旅人来信、接收预约、搭配菜单，准备茶饮与温泉，种植并收获专属材料。了解客人的喜好，记录每日收支与反馈，让旅馆在一次次款待中慢慢成长。",
+    "id": "games:steam:5305270",
+    "media": "games",
+    "title": "山谷来信",
+    "score": 0,
+    "reason": ""
+   },
+   {
+    "original_title": "",
+    "date": "2026 年 12 月 18 日",
+    "creators": [
+     "Furnarius Games"
+    ],
+    "tags": [
+     "冒险",
+     "独立",
+     "免费开玩"
+    ],
+    "rating": null,
+    "rating_count": null,
+    "price": {
+     "final": 0.0,
+     "original": 0.0,
+     "discount": 0
+    },
+    "url": "https://store.steampowered.com/app/5149130/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5149130/fac86a591fb013f1671ce4c535b2646dee3ba0eb/header.jpg?t=1797643547",
+    "signal": "新作",
+    "signal_note": "",
+    "summary": "两名侦探被困在一座神秘的宅邸中，调查导师的失踪之谜。他们眼中的环境各不相同，唯一的工具与纽带只有一只海螺。两人必须通力合作，破解谜题，揭开邪教的往事，并设法活着离开。",
+    "id": "games:steam:5149130",
+    "media": "games",
+    "title": "Whispers from Below",
+    "score": 0,
+    "reason": ""
+   },
+   {
+    "original_title": "",
+    "date": "2026 年 12 月 18 日",
+    "creators": [
+     "Adhiraj Bhagawati"
+    ],
+    "tags": [
+     "冒险"
+    ],
+    "rating": null,
+    "rating_count": null,
+    "price": {
+     "final": 22.0,
+     "original": 22.0,
+     "discount": 0
+    },
+    "url": "https://store.steampowered.com/app/5478000/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5478000/2f38d2b48d75df9e151c71b797442bcd4b606d71/header.jpg?t=1797643180",
+    "signal": "新作",
+    "signal_note": "",
+    "summary": "First-person psychological horror. Alex Reed signed up for Project Somnus to finally sleep. Every session drops him into a dream built from his own past, and so",
+    "id": "games:steam:5478000",
+    "media": "games",
+    "title": "The Somnus Fracture",
+    "score": 0,
+    "reason": ""
+   },
+   {
+    "original_title": "",
+    "date": "2026 年 12 月 18 日",
+    "creators": [
+     "Ironwerks Studios"
+    ],
+    "tags": [
+     "动作",
+     "独立",
+     "策略"
+    ],
+    "rating": null,
+    "rating_count": null,
+    "price": {
+     "final": 19.8,
+     "original": 33.0,
+     "discount": 40
+    },
+    "url": "https://store.steampowered.com/app/4799200/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4799200/8c83ac6ff1f2a96e3bdfc6eda5df1a4cf0e5f39d/header.jpg?t=1797641702",
+    "signal": "新作",
+    "signal_note": "-40%",
+    "summary": "Fight through massive alien hordes, craft devastating builds, and discover powerful loot combinations in this fast-paced sci-fi action roguelite. Every decision",
+    "id": "games:steam:4799200",
+    "media": "games",
+    "title": "Neophyte Protocol",
+    "score": 0,
+    "reason": ""
+   },
+   {
+    "original_title": "",
+    "date": "2026 年 12 月 18 日",
+    "creators": [
+     "NaipSoft"
+    ],
+    "tags": [
+     "休闲",
+     "独立"
+    ],
+    "rating": null,
+    "rating_count": null,
+    "price": {
+     "final": 3.0,
+     "original": 5.0,
+     "discount": 40
+    },
+    "url": "https://store.steampowered.com/app/5657820/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5657820/8f69cfa85af69edeadb57489947eb2c938261334/header.jpg?t=1797639867",
+    "signal": "新作",
+    "signal_note": "-40%",
+    "summary": "加入这场冒险，在坎昆精心打造的风景中，寻找101只狗狗的藏身之处🐾。🏆赢取海量成就。你能找到多少只狗狗🐶呢？🔎快行动吧！⏱️",
+    "id": "games:steam:5657820",
+    "media": "games",
+    "title": "101 Dogs Hidden in Cancun",
+    "score": 0,
+    "reason": ""
+   },
+   {
+    "original_title": "",
+    "date": "2026 年 12 月 18 日",
+    "creators": [
+     "mobx.games"
+    ],
+    "tags": [
+     "独立",
+     "竞速",
+     "模拟",
+     "体育"
+    ],
+    "rating": null,
+    "rating_count": null,
+    "price": {
+     "final": 25.2,
+     "original": 28.0,
+     "discount": 10
+    },
+    "url": "https://store.steampowered.com/app/5163240/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5163240/08905b12b49007ab1d1f45a28e4f3da5cad35c59/header.jpg?t=1797637917",
+    "signal": "新作",
+    "signal_note": "-10%",
+    "summary": "Three minutes, one track, your best lap counts. Compete against the world on 60 unique tracks with incredible variation. Race your friends and beat their times,",
+    "id": "games:steam:5163240",
+    "media": "games",
+    "title": "TrackBlitz",
+    "score": 0,
+    "reason": ""
+   },
+   {
+    "original_title": "",
+    "date": "2026 年 12 月 18 日",
+    "creators": [
+     "Vibe Coded Slopware"
+    ],
+    "tags": [
+     "动作",
+     "休闲",
+     "独立",
+     "免费开玩"
+    ],
+    "rating": null,
+    "rating_count": null,
+    "price": {
+     "final": 0.0,
+     "original": 0.0,
+     "discount": 0
+    },
+    "url": "https://store.steampowered.com/app/5629950/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5629950/e526e1742b4ec9bce0d6785a0176c4a9b44d4a39/header.jpg?t=1797641593",
+    "signal": "新作",
+    "signal_note": "",
+    "summary": "You are the raid boss. Patrol between two rocks, flatten parties of tiny heroes and listen to their panicked raid chat. Then break your leash and wreck a kingdo",
+    "id": "games:steam:5629950",
+    "media": "games",
+    "title": "The Endgame is ME",
+    "score": 0,
+    "reason": ""
+   },
+   {
+    "original_title": "",
+    "date": "2026 年 12 月 18 日",
+    "creators": [
+     "Afzal Ansari"
+    ],
+    "tags": [
+     "动作",
+     "独立"
+    ],
+    "rating": null,
+    "rating_count": null,
+    "price": {
+     "final": 8.58,
+     "original": 13.0,
+     "discount": 34
+    },
+    "url": "https://store.steampowered.com/app/4386140/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4386140/6076b7335c8e8304c7ee02944d4340df24624a85/header.jpg?t=1797637337",
+    "signal": "新作",
+    "signal_note": "-34%",
+    "summary": "Play as a Magical Arrow and Fight for your Survival in the Space. A fast-paced arcade game packed with relentless and sci-fi enemy waves. Dodge, Attack &amp; Up",
+    "id": "games:steam:4386140",
+    "media": "games",
+    "title": "Arrow Hell",
+    "score": 0,
+    "reason": ""
+   },
+   {
+    "original_title": "",
+    "date": "2026 年 12 月 18 日",
+    "creators": [
+     "NETBYTE"
+    ],
+    "tags": [
+     "动作",
+     "休闲",
+     "策略"
+    ],
+    "rating": null,
+    "rating_count": null,
+    "price": {
+     "final": 15.2,
+     "original": 19.0,
+     "discount": 20
+    },
+    "url": "https://store.steampowered.com/app/4548520/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4548520/795e0ecd8272576069eb98ea664ae3cf26e779a6/header.jpg?t=1797636960",
+    "signal": "新作",
+    "signal_note": "-20%",
+    "summary": "Neon Syntax 是一款单人竞技场肉鸽游戏，背景设定在霓虹闪烁的赛博朋克竞技场。从五个职业中选一个，搭配150多种可随机升级的道具，组出一套能打倒 Apex 首领的装备。",
+    "id": "games:steam:4548520",
+    "media": "games",
+    "title": "Neon Syntax",
+    "score": 0,
+    "reason": ""
+   },
+   {
+    "original_title": "",
+    "date": "2026 年 12 月 18 日",
+    "creators": [
+     "Emerald Knight Interactive LLC"
+    ],
+    "tags": [
+     "休闲",
+     "独立",
+     "模拟",
+     "策略"
+    ],
+    "rating": null,
+    "rating_count": null,
+    "price": {
+     "final": 12.0,
+     "original": 15.0,
+     "discount": 20
+    },
+    "url": "https://store.steampowered.com/app/5341900/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5341900/08d6e7e171270df4edbe3575589c0bbf6a3b2135/header.jpg?t=1797635384",
+    "signal": "新作",
+    "signal_note": "-20%",
+    "summary": "Click Army is a idle clicker strategy game about building up your army and fighting battles against a variety of different factions.",
+    "id": "games:steam:5341900",
+    "media": "games",
+    "title": "Click Army",
+    "score": 0,
+    "reason": ""
+   },
+   {
+    "original_title": "",
+    "date": "2026 年 12 月 18 日",
+    "creators": [
+     "washitapeu"
+    ],
+    "tags": [
+     "动作",
+     "独立"
+    ],
+    "rating": null,
+    "rating_count": null,
+    "price": {
+     "final": 23.8,
+     "original": 28.0,
+     "discount": 15
+    },
+    "url": "https://store.steampowered.com/app/4845370/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4845370/a4ab5846b5ff350020f9cbb0ec16ae63b498b034/header.jpg?t=1797634215",
+    "signal": "新作",
+    "signal_note": "-15%",
+    "summary": "Escape from the Tower of Madness! STICKBIT is a fast-paced 2D Action Tower-Defense Rogue-lite where you build defenses, collect powerups, and blow up lots of ba",
+    "id": "games:steam:4845370",
+    "media": "games",
+    "title": "STICKBIT",
+    "score": 0,
+    "reason": ""
+   },
+   {
+    "original_title": "",
+    "date": "2026 年 12 月 18 日",
+    "creators": [
+     "dantigames"
+    ],
+    "tags": [
+     "独立",
+     "角色扮演",
+     "策略"
+    ],
+    "rating": null,
+    "rating_count": null,
+    "price": {
+     "final": 35.0,
+     "original": 35.0,
+     "discount": 0
+    },
+    "url": "https://store.steampowered.com/app/5678720/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5678720/d7b8bafa8565684b0fabccf43709bbee1351f41d/header_schinese.jpg?t=1797633785",
+    "signal": "新作",
+    "signal_note": "",
+    "summary": "召唤卡牌，率领魔物大军展开即时战略战斗！收集380多种卡牌，运用献祭召唤、部位破坏、分支进化与个体育成打造专属军团。挑战无限地下城、巨型首领、挑战塔与连续耐久战，推进图鉴研究，参与NPC拍卖，经营自己的卡牌商店。在单人冒险中不断探索构筑与成长的乐趣。",
+    "id": "games:steam:5678720",
+    "media": "games",
+    "title": "魔境王",
+    "score": 0,
+    "reason": ""
+   },
+   {
+    "original_title": "",
+    "date": "2026 年 12 月 18 日",
+    "creators": [
+     "Beatspan"
+    ],
+    "tags": [
+     "独立",
+     "模拟"
+    ],
+    "rating": null,
+    "rating_count": null,
+    "price": {
+     "final": 77.0,
+     "original": 77.0,
+     "discount": 0
+    },
+    "url": "https://store.steampowered.com/app/5220810/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5220810/d51ed0b9f0c29c8c4fe896708f92e0c33b351780/header.jpg?t=1797628631",
+    "signal": "新作",
+    "signal_note": "",
+    "summary": "A rhythm game played from real drum sheet music. Learn from snare quarter notes to full charts across 42 worlds, plus endless Survival and 66 grooves. Play 10 b",
+    "id": "games:steam:5220810",
+    "media": "games",
+    "title": "Beatspan",
+    "score": 0,
+    "reason": ""
+   },
+   {
+    "original_title": "",
+    "date": "2026 年 12 月 18 日",
+    "creators": [
+     "STANDER Games"
+    ],
+    "tags": [
+     "休闲",
+     "独立",
+     "策略"
+    ],
+    "rating": null,
+    "rating_count": null,
+    "price": {
+     "final": 17.1,
+     "original": 19.0,
+     "discount": 10
+    },
+    "url": "https://store.steampowered.com/app/5663130/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5663130/764fb54744d4dd2dcd032467b714bdbe52465c37/header.jpg?t=1797626716",
+    "signal": "新作",
+    "signal_note": "-10%",
+    "summary": "Forty-odd years of computing, one OS at a time. A deckbuilding roguelike from 1982 green screens to 2024 AI: draft parts, chain combos, ship builds that boot in",
+    "id": "games:steam:5663130",
+    "media": "games",
+    "title": "Boot Loot",
+    "score": 0,
+    "reason": ""
+   },
+   {
+    "original_title": "",
+    "date": "2026 年 12 月 18 日",
+    "creators": [
+     "Royal Risk Studio"
+    ],
+    "tags": [
+     "独立",
+     "策略"
+    ],
+    "rating": null,
+    "rating_count": null,
+    "price": {
+     "final": 27.9,
+     "original": 31.0,
+     "discount": 10
+    },
+    "url": "https://store.steampowered.com/app/5640230/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5640230/3c38660026994a7d30b46d91c94f3113832db3b8/header.jpg?t=1797624546",
+    "signal": "新作",
+    "signal_note": "-10%",
+    "summary": "516位Boss,每一位都有自己的出千手法。从1到20中选一个数字:玻璃后面藏着一个LIMIT。比Boss更接近,你就出击;超出一点,你就爆牌。一款霓虹赌场肉鸽游戏,20位英雄,每一手牌都由Lady Roulette发出。",
+    "id": "games:steam:5640230",
+    "media": "games",
+    "title": "Royal Risk",
+    "score": 0,
+    "reason": ""
+   },
+   {
+    "original_title": "",
+    "date": "2026 年 12 月 18 日",
+    "creators": [
+     "Liberated Games"
+    ],
+    "tags": [
+     "冒险",
+     "休闲",
+     "角色扮演"
+    ],
+    "rating": null,
+    "rating_count": null,
+    "price": {
+     "final": 26.1,
+     "original": 29.0,
+     "discount": 10
+    },
+    "url": "https://store.steampowered.com/app/5402750/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5402750/4bf286ea2f44bb6d5e48160ec45e800dfd488b28/header.jpg?t=1797648344",
+    "signal": "新作",
+    "signal_note": "-10%",
+    "summary": "Explore, battle, build, and collect in Number Bound, a family-friendly adventure where math and trivia unlock rewards. Play solo or with up to three friends, co",
+    "id": "games:steam:5402750",
+    "media": "games",
+    "title": "Number Bound",
+    "score": 0,
+    "reason": ""
+   },
+   {
+    "original_title": "",
+    "date": "2026 年 12 月 18 日",
+    "creators": [
+     "Exopoint Initiative"
+    ],
+    "tags": [
+     "动作",
+     "独立",
+     "模拟",
+     "策略"
+    ],
+    "rating": null,
+    "rating_count": null,
+    "price": {
+     "final": 70.0,
+     "original": 70.0,
+     "discount": 0
+    },
+    "url": "https://store.steampowered.com/app/5489350/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5489350/96e49bed59ab75c9d1f88c9aba551989a68b1039/header.jpg?t=1797623942",
+    "signal": "新作",
+    "signal_note": "",
+    "summary": "在这款单人太空沙盒游戏中驾驶自己的飞船。战斗、贸易、采矿、回收残骸，用赚来的信用点建立舰队与模块化工厂。搭配舰船装备，登舰夺取敌舰，并使用内置可视化工具制作本地模组。",
+    "id": "games:steam:5489350",
+    "media": "games",
+    "title": "Galaxy Unwritten",
+    "score": 0,
+    "reason": ""
+   },
+   {
+    "original_title": "",
+    "date": "2026 年 12 月 18 日",
+    "creators": [
+     "Bonkboodev"
+    ],
+    "tags": [
+     "冒险",
+     "休闲",
+     "独立",
+     "模拟"
+    ],
+    "rating": null,
+    "rating_count": null,
+    "price": {
+     "final": 40.5,
+     "original": 45.0,
+     "discount": 10
+    },
+    "url": "https://store.steampowered.com/app/5631920/",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5631920/29ba1ec0071570fdddeefb3ff49e4edd85367d64/header.jpg?t=1797622957",
+    "signal": "新作",
+    "signal_note": "-10%",
+    "summary": "在温馨的海岛沙盒里钓鱼、挖宝、装饰小屋，再挑战几个不太靠谱的滑板花招。独自悠闲度日，或叫上最合拍的怪咖朋友，一起玩小游戏、四处探索，理直气壮地无所事事。再钓一条就走。大概吧。",
+    "id": "games:steam:5631920",
+    "media": "games",
+    "title": "Wild Isle: Seasons of Adventure",
+    "score": 0,
+    "reason": ""
+   }
+  ]
+ },
+ "profile": {
+  "books": "- 喜欢《金陵十三钗》：豆瓣读过 4 星\n- 想看/想读/想玩（还没看，说明口味方向）：牺牲\n- 喜欢的类型：小说、华语文学、历史\n- 关注的作者/导演/开发商：严歌苓",
+  "movies": "- 喜欢《饮食男女》：豆瓣看过 5 星\n- 喜欢《给阿嬷的情书》：豆瓣看过 4 星\n- 喜欢《双喜》：豆瓣看过 4 星\n- 喜欢《幽灵公主》：豆瓣看过 4 星\n- 不喜欢《念念相忘》：豆瓣看过 1 星\n- 想看/想读/想玩（还没看，说明口味方向）：悲情城市、海街日记、面子、迷宫饭、只有吉祥寺是想住的街道吗？、初吻、汤屋街物语、追光的日子、迷离时空、豺狼的日子\n- 喜欢的类型：剧情、家庭、爱情、动画\n- 关注的作者/导演/开发商：李安、侯孝贤、是枝裕和、宫崎骏、蔡明亮、坂元裕二\n- 常看地区：华语、日本",
+  "games": "- 喜欢《地铁：离乡》：豆瓣在玩\n- 喜欢《Apex Legends》：豆瓣加了 Apex 小组\n- 喜欢的类型：射击、剧情、末世/废土、生存\n- 平台：PC"
+ },
+ "limits": {
+  "books": 5,
+  "movies": 5,
+  "games": 5
+ }
+}
